@@ -1,0 +1,1001 @@
+﻿Customer_ID,Age,Gender,City,City_Tier,Preferred_Channel,Membership_Tier,Days_Since_Last_Purchase,Total_Orders,Lifetime_Spend,Satisfaction_Score,Bought_Laptop,Bought_Mouse,Bought_Monitor,Bought_Keyboard,Bought_Webcam,Bought_Headphones,Bought_Smartphone,Bought_PowerBank,Bought_Smartwatch,Bought_Backpack,Repeat_Buyer
+CUST-1001,40,Male,Delhi,Tier 1,Website,Standard,29,6,"$1,428.94",4,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes
+CUST-1002,,Male,Mumbai,Tier 1,Mobile App,Standard,42,7,$286.79,5,No,No,No,No,No,No,No,Yes,No,No,Yes
+CUST-1003,42,Female,Mumbai,Tier 1,Mobile App,Standard,26,4,"$1,572.34",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1004,51,Female,Bengaluru,Tier 1,In-Store,Silver,2,4,"$1,626.99",5,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+CUST-1005,32,Male,Pune,Tier 2,Website,Standard,69,1,$214.50,5,No,Yes,No,Yes,No,No,No,No,No,No,Yes
+CUST-1006,32,Female,Kolkata,Tier 1,Social Commerce,Platinum,1,11,"$3,580.76",5,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1007,52,Male,Kolkata,Tier 1,Website,Gold,65,39,"$3,933.79",3,No,No,No,No,No,No,Yes,No,Yes,Yes,No
+CUST-1008,43,Female,Delhi,Tier 1,Mobile App,Silver,101,7,"$1,555.61",3,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1009,29,Female,Lucknow,Tier 2,Mobile App,Gold,26,6,"$1,351.57",4,No,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes
+CUST-1010,40,Female,Bengaluru,Tier 1,Mobile App,Standard,35,21,"$2,905.98",5,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1011,29,Female,Mumbai,Tier 1,Mobile App,Silver,30,8,"$2,578.48",3,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes
+CUST-1012,29,Female,Chennai,Tier 1,Mobile App,Silver,23,27,"$2,446.56",3,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1013,37,Male,Mumbai,Tier 1,Mobile App,Gold,99,2,"$1,120.73",4,No,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No
+CUST-1014,18,Female,Bengaluru,Tier 1,Website,Gold,101,9,"$1,066.28",3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1015,142,Male,Kolkata,Tier 1,In-Store,Standard,19,13,"$3,041.55",5,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1016,28,Female,Jaipur,Tier 2,Website,Platinum,43,9,"$2,943.38",3,Yes,Yes,No,No,No,No,No,No,No,Yes,Yes
+CUST-1017,23,Female,Kolkata,Tier 1,In-Store,Standard,118,10,$606.93,3,No,Yes,No,No,No,No,No,No,Yes,No,Yes
+CUST-1018,38,Female,Hyderabad,Tier 1,Mobile App,Gold,148,10,"$1,282.06",4,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No
+CUST-1019,25,Male,Indore,Tier 3,Mobile App,Platinum,33,1,$806.81,4,No,Yes,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1020,19,Female,Mumbai,Tier 1,Website,Standard,28,3,$804.31,3,Yes,Yes,No,No,Yes,No,No,No,No,No,Yes
+CUST-1021,51,Female,Delhi,Tier 1,Website,Silver,15,4,$574.36,5,No,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1022,32,Female,Bengaluru,Tier 1,Mobile App,Standard,144,6,"$2,030.27",3,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1023,35,Male,Bengaluru,Tier 1,In-Store,Standard,7,4,"$1,577.63",5,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1024,19,Male,Bengaluru,Tier 1,In-Store,Silver,40,3,"$1,569.48",3,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No
+CUST-1025,29,Male,Jaipur,Tier 2,Website,Silver,15,19,"$2,076.73",2,Yes,Yes,No,No,No,No,No,No,No,Yes,No
+CUST-1026,36,Male,Hyderabad,Tier 1,Mobile App,Platinum,15,6,"$1,638.43",5,Yes,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1027,22,Female,Chennai,Tier 1,In-Store,Silver,24,7,"$1,513.53",5,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1028,39,Male,Delhi,Tier 1,Website,Silver,303,1,"$1,552.99",3,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No
+CUST-1029,28,Non-Binary,Pune,Tier 2,In-Store,Gold,3,4,"$1,084.05",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1030,31,Male,Lucknow,Tier 2,In-Store,Platinum,39,7,"$2,571.38",3,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No
+CUST-1031,28,Male,Pune,Tier 2,In-Store,Standard,4,10,"$2,230.11",4,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1032,55,Female,Mumbai,Tier 1,Website,Platinum,8,9,"$2,667.38",4,Yes,No,No,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1033,34,Female,Chennai,Tier 1,Mobile App,Standard,27,9,"$2,259.35",3,Yes,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1034,23,Female,Mumbai,Tier 1,Website,Gold,33,5,$342.90,5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1035,44,Female,Delhi,Tier 1,Website,Standard,14,6,"$2,109.91",3,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1036,21,Female,Mumbai,Tier 1,In-Store,Standard,18,6,"$1,455.48",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1037,37,Male,Chennai,Tier 1,Mobile App,Standard,5,1,"$1,108.34",3,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No
+CUST-1038,18,Non-Binary,Hyderabad,Tier 1,Mobile App,Silver,17,2,$335.27,4,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1039,20,Non-Binary,Mumbai,Tier 1,In-Store,Standard,153,10,"$1,559.42",2,No,No,No,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1040,37,Female,Bengaluru,Tier 1,In-Store,Standard,131,8,"$2,428.95",3,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No
+CUST-1041,43,Male,Bengaluru,Tier 1,Social Commerce,Silver,19,7,"$2,571.02",4,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1042,36,Female,Bengaluru,Tier 1,In-Store,Gold,39,6,"$2,070.98",4,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1043,33,Male,Mumbai,Tier 1,Website,Standard,109,9,"$1,870.28",1,Yes,No,Yes,No,No,Yes,No,No,Yes,No,No
+CUST-1044,31,Male,Bengaluru,Tier 1,Website,Standard,1,5,$246.07,3,No,No,No,No,No,No,No,Yes,No,No,No
+CUST-1045,18,Male,Hyderabad,Tier 1,In-Store,Standard,75,10,"$2,237.58",3,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No
+CUST-1046,27,Male,Mumbai,Tier 1,Website,Standard,134,15,"$1,805.24",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1047,29,Female,Mumbai,Tier 1,Website,Gold,5,3,$340.16,3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1048,,Female,Bengaluru,Tier 1,Mobile App,Gold,8,5,"$1,382.61",4,Yes,Yes,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1049,38,Female,Lucknow,Tier 2,Website,Silver,146,7,$845.05,2,No,No,Yes,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1050,18,Male,Chennai,Tier 1,In-Store,Standard,35,11,"$1,558.14",4,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1051,38,Male,Chennai,Tier 1,Mobile App,Gold,1,1,$596.99,4,No,Yes,Yes,No,Yes,No,No,No,No,No,Yes
+CUST-1052,30,Male,Bengaluru,Tier 1,Mobile App,Silver,14,2,"$1,041.54",5,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1053,27,Non-Binary,Chennai,Tier 1,Mobile App,Gold,27,12,"$2,059.29",2,No,No,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1054,41,Male,Mumbai,Tier 1,Mobile App,Silver,54,21,"$3,038.96",5,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No
+CUST-1055,46,Female,Chennai,Tier 1,Mobile App,Gold,60,15,"$2,978.86",2,No,No,No,No,No,Yes,No,Yes,Yes,No,No
+CUST-1056,45,Female,Lucknow,Tier 2,Website,Silver,243,3,$976.07,2,No,No,Yes,Yes,No,Yes,No,No,Yes,No,No
+CUST-1057,25,Male,Chennai,Tier 1,Social Commerce,Standard,16,3,"$2,056.61",4,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1058,31,Female,Jaipur,Tier 2,Website,Platinum,35,18,"$2,298.34",3,No,No,No,No,No,No,No,Yes,No,Yes,Yes
+CUST-1059,38,Female,Hyderabad,Tier 1,Mobile App,Silver,35,2,$774.70,3,No,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No
+CUST-1060,45,Female,Mumbai,Tier 1,Mobile App,Silver,24,4,"$1,268.15",5,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1061,29,Female,Jaipur,Tier 2,Website,Standard,9,6,"$1,026.36",3,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1062,32,Male,Mumbai,Tier 1,Mobile App,Silver,171,8,"$1,211.49",3,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1063,22,Male,Kolkata,Tier 1,In-Store,Silver,87,12,"$1,474.43",3,No,Yes,Yes,No,Yes,No,No,No,No,No,No
+CUST-1064,21,Female,Mumbai,Tier 1,Website,Standard,32,8,"$2,088.52",4,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1065,43,Female,Mumbai,Tier 1,In-Store,Standard,42,8,"$2,142.43",3,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1066,49,Male,Bengaluru,Tier 1,Mobile App,Silver,12,10,"$2,315.60",5,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes
+CUST-1067,34,Female,Delhi,Tier 1,Website,Gold,36,9,"$2,353.07",3,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1068,46,Female,Kolkata,Tier 1,Mobile App,Silver,54,5,$950.60,4,No,Yes,No,No,No,Yes,Yes,No,No,No,No
+CUST-1069,38,Female,Kolkata,Tier 1,Social Commerce,Standard,33,5,"$1,617.80",5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1070,27,Male,Mumbai,Tier 1,Website,Silver,209,11,"$2,147.17",2,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No
+CUST-1071,38,Female,Mumbai,Tier 1,Mobile App,Standard,43,11,"$1,233.55",3,No,No,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1072,51,Female,Kolkata,Tier 1,Mobile App,Standard,21,11,"$2,387.04",3,Yes,No,No,No,No,Yes,Yes,No,Yes,No,No
+CUST-1073,34,Male,Bengaluru,Tier 1,Mobile App,Standard,67,1,"$1,387.95",3,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No
+CUST-1074,52,Male,Hyderabad,Tier 1,Website,Standard,9,4,$764.44,3,No,No,No,No,No,No,Yes,Yes,No,No,No
+CUST-1075,18,Non-Binary,Chennai,Tier 1,Mobile App,Standard,22,19,"$1,841.28",1,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1076,44,Male,Pune,Tier 2,Website,Standard,20,3,$77.01,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1077,35,Female,Hyderabad,Tier 1,Mobile App,Standard,26,1,$560.14,3,No,No,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1078,31,Female,Bengaluru,Tier 1,Website,Standard,69,9,$908.70,1,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1079,36,Male,Chennai,Tier 1,In-Store,Silver,30,3,$457.60,4,No,No,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1080,18,Female,Delhi,Tier 1,In-Store,Silver,72,18,,2,No,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1081,32,Male,Delhi,Tier 1,In-Store,Standard,39,5,$476.60,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1082,38,Female,Pune,Tier 2,Mobile App,Gold,19,2,"$1,091.69",3,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No
+CUST-1083,51,Male,Bengaluru,Tier 1,Mobile App,Standard,75,2,,2,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1084,29,Female,Pune,Tier 2,Website,Silver,13,1,$589.32,3,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1085,26,Male,Pune,Tier 2,Mobile App,Standard,12,8,"$1,791.01",5,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,Yes
+CUST-1086,29,Male,Jaipur,Tier 2,Website,Standard,32,7,"$1,647.84",4,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1087,45,Female,Lucknow,Tier 2,Mobile App,Silver,14,20,$735.70,3,No,No,No,No,No,No,No,Yes,Yes,No,No
+CUST-1088,38,Male,Bengaluru,Tier 1,Mobile App,Silver,1,2,"$1,269.42",4,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,Yes
+CUST-1089,29,Female,Delhi,Tier 1,Mobile App,Gold,48,7,"$98,500.00",3,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes
+CUST-1090,40,Male,Chennai,Tier 1,In-Store,Silver,33,8,"$1,155.55",4,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1091,36,Female,Bengaluru,Tier 1,Mobile App,Platinum,27,13,"$3,116.28",4,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,Yes
+CUST-1092,45,Male,Chennai,Tier 1,Website,Standard,154,1,$177.28,4,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1093,27,Female,Hyderabad,Tier 1,Mobile App,Standard,39,17,"$5,241.32",2,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1094,31,Male,Hyderabad,Tier 1,Website,Standard,90,1,"$1,119.35",4,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1095,30,Male,Bengaluru,Tier 1,Mobile App,Standard,7,3,$902.93,3,No,No,No,No,No,Yes,Yes,No,No,No,No
+CUST-1096,18,Male,Delhi,Tier 1,In-Store,Silver,38,9,"$1,020.71",2,No,No,No,No,No,No,No,Yes,Yes,No,No
+CUST-1097,38,Male,Bengaluru,Tier 1,In-Store,Silver,92,17,"$2,148.26",4,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes
+CUST-1098,37,Female,Mumbai,Tier 1,Mobile App,Standard,40,15,"$1,470.46",5,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1099,35,Male,Jaipur,Tier 2,Social Commerce,Platinum,57,9,"$2,178.02",4,Yes,No,No,No,Yes,Yes,No,No,No,Yes,No
+CUST-1100,32,Female,Bengaluru,Tier 1,Social Commerce,Gold,21,1,"$1,212.71",2,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No
+CUST-1101,19,Male,Mumbai,Tier 1,In-Store,Standard,5,9,"$1,117.43",4,Yes,Yes,No,Yes,Yes,No,No,No,No,No,Yes
+CUST-1102,30,Male,Mumbai,Tier 1,,Standard,28,19,"$1,346.02",3,No,No,Yes,No,No,Yes,No,No,No,Yes,Yes
+CUST-1103,31,Female,Chennai,Tier 1,Mobile App,Standard,23,14,$626.08,4,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1104,26,Female,Chennai,Tier 1,Website,Standard,91,8,,3,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1105,33,Male,Bengaluru,Tier 1,Mobile App,Standard,13,7,$758.08,5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1106,39,Male,Mumbai,Tier 1,Mobile App,Silver,154,5,"$1,598.22",3,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1107,55,Male,Bengaluru,Tier 1,Social Commerce,Standard,143,7,"$1,870.32",2,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No
+CUST-1108,36,Female,Delhi,Tier 1,Mobile App,Standard,13,3,$948.46,3,No,No,Yes,No,No,Yes,No,No,Yes,Yes,No
+CUST-1109,37,Female,Chennai,Tier 1,In-Store,Platinum,20,22,"$4,558.75",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1110,34,Male,Chennai,Tier 1,In-Store,Silver,102,6,$893.56,3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1111,18,Female,Bengaluru,Tier 1,In-Store,Platinum,153,3,"$1,712.57",3,No,No,No,No,No,No,Yes,Yes,Yes,No,No
+CUST-1112,34,Female,Delhi,Tier 1,Social Commerce,Standard,27,6,$571.86,3,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1113,35,Female,Indore,Tier 3,Mobile App,Standard,18,12,"$2,156.99",5,No,Yes,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1114,62,Female,Bengaluru,Tier 1,Mobile App,Silver,34,5,"$1,113.92",4,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1115,32,Male,Hyderabad,Tier 1,Mobile App,Standard,53,11,$693.00,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1116,38,Male,Mumbai,Tier 1,Mobile App,Standard,15,9,"$1,224.36",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1117,34,Male,Kolkata,Tier 1,Mobile App,Silver,61,11,"$1,861.49",2,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1118,22,Male,Mumbai,Tier 1,Mobile App,Silver,3,6,"$1,350.49",4,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes
+CUST-1119,47,Female,Kolkata,Tier 1,In-Store,Standard,3,6,"$1,805.46",3,No,No,No,No,No,Yes,Yes,No,Yes,No,No
+CUST-1120,,Female,Indore,Tier 3,Website,Silver,22,10,"$1,285.22",4,Yes,No,No,Yes,Yes,No,No,No,No,No,Yes
+CUST-1121,43,Male,Bengaluru,Tier 1,Mobile App,Standard,20,6,"$1,953.48",3,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1122,24,Male,Mumbai,Tier 1,Website,Standard,18,3,"$1,709.05",2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1123,50,Male,Mumbai,Tier 1,Mobile App,Standard,31,8,"$3,340.13",5,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes
+CUST-1124,19,Female,Bengaluru,Tier 1,Mobile App,Standard,18,4,"$1,457.38",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1125,41,Male,Delhi,Tier 1,In-Store,Standard,10,6,"$1,044.74",5,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1126,59,Female,Mumbai,Tier 1,Website,Platinum,17,13,"$2,282.65",5,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1127,24,Male,Hyderabad,Tier 1,In-Store,Silver,166,7,"$1,794.71",4,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,Yes
+CUST-1128,28,Male,Bengaluru,Tier 1,Mobile App,Silver,24,9,"$1,766.15",4,Yes,No,No,No,Yes,No,No,No,No,No,No
+CUST-1129,36,Non-Binary,Delhi,Tier 1,In-Store,Standard,27,3,"$1,071.44",3,No,No,Yes,No,Yes,Yes,No,No,Yes,No,No
+CUST-1130,29,Female,Jaipur,Tier 2,Website,Standard,39,8,"$1,964.37",3,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No
+CUST-1131,18,Male,Mumbai,Tier 1,Website,Standard,185,3,$672.21,2,No,No,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1132,35,Female,Lucknow,Tier 2,Website,Standard,13,11,"$2,026.14",5,No,No,No,Yes,No,No,Yes,Yes,No,No,Yes
+CUST-1133,23,Female,Delhi,Tier 1,In-Store,Standard,52,4,"$1,228.76",2,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1134,40,Female,Jaipur,Tier 2,Website,Gold,57,2,$977.51,4,Yes,Yes,No,No,No,No,No,No,No,Yes,No
+CUST-1135,24,Male,Chennai,Tier 1,Website,Silver,43,5,"$1,422.38",3,Yes,Yes,No,No,Yes,No,No,No,No,Yes,No
+CUST-1136,52,Female,Pune,Tier 2,Social Commerce,Silver,5,6,"$2,255.16",4,No,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1137,26,Female,Indore,Tier 3,,Silver,51,6,"$1,615.23",2,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No
+CUST-1138,,Female,Delhi,Tier 1,Website,Platinum,3,3,$314.62,3,No,Yes,No,No,No,No,No,No,No,No,No
+CUST-1139,43,Male,Indore,Tier 3,In-Store,Standard,41,10,"$1,636.76",2,No,No,No,No,No,No,Yes,Yes,No,No,No
+CUST-1140,21,Male,Bengaluru,Tier 1,Mobile App,Standard,61,3,"$1,791.83",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1141,37,Male,Bengaluru,Tier 1,Mobile App,Standard,11,8,"$2,113.69",5,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes
+CUST-1142,49,Female,Bengaluru,Tier 1,Website,Gold,83,7,"$1,755.34",3,No,No,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1143,18,Male,Kolkata,Tier 1,Social Commerce,Platinum,2,18,"$5,099.00",4,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1144,37,Female,Mumbai,Tier 1,Social Commerce,Standard,84,3,$326.37,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1145,,Female,Kolkata,Tier 1,Mobile App,Gold,28,2,$772.03,3,No,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes
+CUST-1146,43,Male,Kolkata,Tier 1,Website,Gold,12,1,"$1,392.71",3,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1147,21,Female,Hyderabad,Tier 1,Mobile App,Standard,7,4,"$1,491.86",4,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No
+CUST-1148,20,Male,Pune,Tier 2,Social Commerce,Standard,138,11,"$1,820.38",5,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes
+CUST-1149,40,Female,Bengaluru,Tier 1,Social Commerce,Standard,4,5,"$1,057.46",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1150,38,Male,Delhi,Tier 1,Website,Platinum,10,5,"$2,710.48",4,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CUST-1151,,Female,Delhi,Tier 1,In-Store,Standard,20,1,$400.69,2,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No
+CUST-1152,38,Female,Delhi,Tier 1,In-Store,Gold,44,2,"$1,785.76",2,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No
+CUST-1153,27,Female,Mumbai,Tier 1,Website,Standard,36,7,"$1,205.53",1,No,No,No,No,No,No,Yes,Yes,No,No,No
+CUST-1154,37,Female,Bengaluru,Tier 1,Mobile App,Gold,7,10,"$1,103.90",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1155,38,Female,Delhi,Tier 1,Website,Standard,16,7,"$1,213.03",5,Yes,Yes,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1156,27,Female,Indore,Tier 3,Website,Silver,13,4,$821.24,2,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No
+CUST-1157,55,Female,Kolkata,Tier 1,Website,Gold,11,4,"$1,916.68",4,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+CUST-1158,40,Female,Bengaluru,Tier 1,Mobile App,Gold,24,8,$724.36,4,No,Yes,Yes,No,Yes,No,No,No,No,No,Yes
+CUST-1159,21,Male,Chennai,Tier 1,Social Commerce,Gold,55,4,"$1,468.23",5,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,Yes
+CUST-1160,42,Female,Mumbai,Tier 1,Mobile App,Standard,12,5,"$1,436.98",3,No,Yes,No,No,No,No,Yes,No,No,Yes,No
+CUST-1161,,Female,Bengaluru,Tier 1,Website,Silver,21,3,$962.35,4,Yes,No,No,No,No,No,No,No,No,No,Yes
+CUST-1162,43,Female,Chennai,Tier 1,Website,Standard,23,1,"$1,242.09",4,Yes,Yes,No,Yes,No,No,No,No,Yes,No,Yes
+CUST-1163,47,Male,Kolkata,Tier 1,Website,Standard,169,5,"$1,174.48",3,No,No,No,No,No,Yes,Yes,Yes,No,No,No
+CUST-1164,25,Female,Bengaluru,Tier 1,Website,Silver,140,9,"$1,151.44",5,No,No,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1165,,Male,Indore,Tier 3,Mobile App,Standard,73,7,"$1,373.03",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1166,39,Female,Jaipur,Tier 2,Mobile App,Silver,13,12,"$3,972.18",3,Yes,Yes,No,No,No,No,Yes,No,No,No,No
+CUST-1167,44,Male,Chennai,Tier 1,Website,Platinum,4,4,$617.71,4,No,Yes,No,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1168,55,Female,Kolkata,Tier 1,Website,Standard,18,8,"$1,058.81",4,No,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1169,32,Non-Binary,Chennai,Tier 1,Mobile App,Silver,14,1,"$1,903.13",3,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No
+CUST-1170,26,Male,Delhi,Tier 1,In-Store,Standard,32,18,"$1,700.33",3,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1171,25,Non-Binary,Bengaluru,Tier 1,Website,Standard,68,5,"$1,657.81",4,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1172,26,Male,Mumbai,Tier 1,Website,Standard,88,7,"$1,315.79",1,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,No
+CUST-1173,34,Female,Kolkata,Tier 1,In-Store,Platinum,84,11,"$2,020.62",2,Yes,No,No,No,Yes,Yes,No,No,No,No,No
+CUST-1174,38,Female,Kolkata,Tier 1,Mobile App,Gold,21,8,"$1,055.53",3,No,No,No,Yes,No,No,No,Yes,No,No,Yes
+CUST-1175,38,Female,Delhi,Tier 1,Mobile App,Gold,53,12,"$5,058.17",4,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1176,44,Female,Indore,Tier 3,In-Store,Platinum,17,5,$826.39,3,No,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1177,35,Female,Jaipur,Tier 2,Website,Standard,3,4,"$1,067.12",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1178,50,Male,Hyderabad,Tier 1,Website,Standard,55,6,$504.14,3,No,No,No,No,No,Yes,No,Yes,No,Yes,Yes
+CUST-1179,32,Male,Kolkata,Tier 1,,Silver,1,9,"$1,548.65",3,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1180,64,Female,Jaipur,Tier 2,In-Store,Silver,24,2,$692.21,1,No,No,No,No,No,No,Yes,No,No,No,No
+CUST-1181,41,Female,Mumbai,Tier 1,Social Commerce,Standard,18,13,"$1,610.61",5,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,Yes
+CUST-1182,25,Female,Pune,Tier 2,Website,Standard,54,2,$587.55,2,No,Yes,Yes,No,No,No,No,Yes,No,Yes,No
+CUST-1183,23,Female,Mumbai,Tier 1,Website,Silver,66,5,"$1,552.25",2,No,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1184,40,Male,Pune,Tier 2,Mobile App,Silver,17,7,$714.46,5,No,Yes,No,No,No,No,No,No,No,No,Yes
+CUST-1185,32,Female,Delhi,Tier 1,Mobile App,Standard,76,14,"$1,148.28",4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1186,42,Male,Jaipur,Tier 2,,Silver,16,6,"$1,187.44",3,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1187,40,Female,Lucknow,Tier 2,Mobile App,Silver,27,3,$318.42,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1188,34,Male,Mumbai,Tier 1,Social Commerce,Silver,59,13,"$1,552.32",3,Yes,No,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1189,25,Male,Bengaluru,Tier 1,Website,Standard,54,14,"$1,456.20",4,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes
+CUST-1190,18,Male,Indore,Tier 3,Website,Gold,197,4,"$1,410.96",2,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No
+CUST-1191,30,Male,Kolkata,Tier 1,,Standard,12,7,$746.69,3,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes
+CUST-1192,44,Female,Jaipur,Tier 2,Mobile App,Standard,49,29,"$3,515.96",3,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1193,37,Male,Chennai,Tier 1,Mobile App,Gold,43,13,,2,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No
+CUST-1194,21,Male,Bengaluru,Tier 1,Website,Silver,111,1,,5,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1195,36,Male,Delhi,Tier 1,Mobile App,Standard,8,19,"$2,312.67",4,Yes,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1196,39,Male,Delhi,Tier 1,Website,Silver,63,1,$787.44,3,No,No,No,No,No,No,Yes,No,No,Yes,Yes
+CUST-1197,25,Male,Hyderabad,Tier 1,In-Store,Silver,38,7,"$2,571.72",3,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes
+CUST-1198,36,Male,Bengaluru,Tier 1,In-Store,Gold,15,7,"$2,412.34",4,Yes,No,Yes,No,Yes,No,Yes,No,No,No,Yes
+CUST-1199,35,Female,Kolkata,Tier 1,Website,Gold,29,6,"$2,463.71",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1200,22,Female,Kolkata,Tier 1,Mobile App,Silver,19,3,"$1,263.41",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1201,38,Female,Kolkata,Tier 1,In-Store,Silver,39,8,$498.82,5,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CUST-1202,41,Male,Jaipur,Tier 2,In-Store,Standard,99,4,"$1,288.31",1,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,No
+CUST-1203,46,Male,Indore,Tier 3,Mobile App,Standard,38,14,"$2,307.41",5,Yes,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes
+CUST-1204,46,Female,Bengaluru,Tier 1,In-Store,Standard,45,1,$112.47,3,No,Yes,No,No,No,No,No,No,No,No,Yes
+CUST-1205,19,Female,Pune,Tier 2,Mobile App,Silver,33,12,"$2,180.68",3,No,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No
+CUST-1206,24,Male,Hyderabad,Tier 1,In-Store,Silver,3,1,"$1,103.23",5,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1207,40,Male,Kolkata,Tier 1,Social Commerce,Standard,12,5,$958.90,2,No,No,No,No,No,No,No,No,No,No,No
+CUST-1208,40,Male,Lucknow,Tier 2,Mobile App,Standard,31,5,"$1,265.58",4,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes
+CUST-1209,40,Male,Delhi,Tier 1,In-Store,Silver,17,5,"$1,694.86",3,Yes,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes
+CUST-1210,72,Male,Mumbai,Tier 1,Website,Standard,10,3,$447.01,3,No,Yes,No,No,No,No,No,Yes,No,No,No
+CUST-1211,41,Female,Jaipur,Tier 2,Social Commerce,Gold,32,4,"$1,739.64",5,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1212,47,Female,Bengaluru,Tier 1,Website,Standard,18,2,"$1,092.41",3,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1213,45,Female,Pune,Tier 2,In-Store,Silver,14,6,,2,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,No
+CUST-1214,42,Female,Jaipur,Tier 2,Mobile App,Platinum,29,12,"$2,837.45",5,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes
+CUST-1215,31,Female,Mumbai,Tier 1,Mobile App,Standard,7,1,"$1,970.66",4,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No
+CUST-1216,43,Female,Jaipur,Tier 2,Mobile App,Silver,119,4,"$1,728.17",4,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1217,26,Female,Bengaluru,Tier 1,Social Commerce,Standard,92,17,"$2,287.59",4,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1218,32,Male,Kolkata,Tier 1,In-Store,Silver,56,1,"$1,366.59",5,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1219,29,Male,Chennai,Tier 1,In-Store,Silver,6,3,$772.88,4,No,No,No,No,No,Yes,Yes,No,No,No,No
+CUST-1220,35,Male,Lucknow,Tier 2,Social Commerce,Standard,68,1,$273.39,5,No,Yes,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1221,60,Female,Mumbai,Tier 1,Mobile App,Silver,75,1,"$1,379.62",5,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes
+CUST-1222,18,Female,Kolkata,Tier 1,Mobile App,Gold,66,23,"$2,288.40",4,Yes,No,No,No,No,No,Yes,Yes,No,Yes,Yes
+CUST-1223,42,Male,Hyderabad,Tier 1,Mobile App,Standard,6,11,"$2,130.06",5,No,No,No,No,No,No,No,Yes,Yes,No,Yes
+CUST-1224,18,Female,Hyderabad,Tier 1,Mobile App,Standard,47,16,$941.30,4,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1225,29,Male,Hyderabad,Tier 1,Mobile App,Gold,81,8,$756.68,3,No,No,No,No,No,No,No,Yes,No,No,Yes
+CUST-1226,46,Female,Mumbai,Tier 1,Website,Silver,39,6,"$1,068.23",3,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1227,35,Male,Delhi,Tier 1,Mobile App,Gold,47,6,"$2,080.46",4,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No
+CUST-1228,,Male,Bengaluru,Tier 1,Mobile App,Silver,28,3,$931.99,5,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1229,27,Female,Pune,Tier 2,Mobile App,Gold,34,15,"$2,175.46",4,No,Yes,No,No,Yes,No,No,Yes,No,Yes,Yes
+CUST-1230,42,Male,Delhi,Tier 1,Mobile App,Standard,2,5,$357.17,5,No,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1231,26,Male,Delhi,Tier 1,Social Commerce,Gold,46,9,$848.70,3,No,No,No,No,No,No,No,Yes,Yes,Yes,No
+CUST-1232,37,Male,Lucknow,Tier 2,In-Store,Platinum,4,9,"$3,401.43",4,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Yes
+CUST-1233,35,Female,Mumbai,Tier 1,Social Commerce,Silver,26,5,"$2,330.58",4,Yes,Yes,No,No,Yes,No,Yes,No,Yes,No,Yes
+CUST-1234,27,Female,Indore,Tier 3,Website,Standard,16,5,"$1,086.23",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1235,58,Male,Chennai,Tier 1,Mobile App,Standard,36,13,"$2,045.58",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1236,,Female,Pune,Tier 2,In-Store,Standard,7,7,,3,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1237,18,Female,Delhi,Tier 1,Mobile App,Standard,53,12,$880.06,4,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CUST-1238,37,Male,Mumbai,Tier 1,Mobile App,Standard,72,3,$762.89,4,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No
+CUST-1239,27,Male,Hyderabad,Tier 1,Mobile App,Silver,9,18,,4,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes
+CUST-1240,44,Male,Pune,Tier 2,Mobile App,Silver,5,17,"$2,049.14",4,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes
+CUST-1241,26,Male,Hyderabad,Tier 1,Mobile App,Standard,8,10,$677.57,4,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CUST-1242,33,Female,Mumbai,Tier 1,Mobile App,Silver,95,9,"$2,595.47",5,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No
+CUST-1243,40,Male,Hyderabad,Tier 1,Website,Standard,34,2,$310.66,3,No,No,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1244,44,Female,Hyderabad,Tier 1,Mobile App,Standard,29,11,"$2,009.21",4,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1245,21,Female,Chennai,Tier 1,Mobile App,Standard,6,7,$410.20,4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1246,31,Male,Hyderabad,Tier 1,In-Store,Silver,48,5,,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1247,29,Female,Pune,Tier 2,Mobile App,Standard,92,2,"$1,559.76",2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No
+CUST-1248,27,Male,Chennai,Tier 1,Mobile App,Standard,80,8,"$1,182.81",5,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1249,54,Female,Mumbai,Tier 1,In-Store,Standard,45,3,$979.63,3,No,No,No,No,No,No,No,Yes,Yes,Yes,No
+CUST-1250,39,Female,Kolkata,Tier 1,Mobile App,Gold,4,5,$947.52,5,No,No,Yes,No,No,No,No,Yes,Yes,No,Yes
+CUST-1251,21,Female,Mumbai,Tier 1,Mobile App,Standard,6,9,"$1,307.97",3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1252,45,Female,Bengaluru,Tier 1,Website,Silver,3,10,"$1,504.26",2,Yes,No,No,No,No,Yes,No,No,Yes,Yes,No
+CUST-1253,58,Male,Bengaluru,Tier 1,Mobile App,Silver,14,9,"$1,605.78",5,Yes,No,No,No,No,No,No,No,No,No,Yes
+CUST-1254,46,Female,Mumbai,Tier 1,Website,Gold,7,3,"$1,664.89",4,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,Yes
+CUST-1255,18,Female,Bengaluru,Tier 1,In-Store,Platinum,14,5,$477.90,4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1256,29,Female,Mumbai,Tier 1,Mobile App,Standard,22,9,"$1,310.13",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1257,48,Female,Pune,Tier 2,Website,Standard,129,10,"$2,568.79",3,No,No,No,No,No,Yes,Yes,No,Yes,No,No
+CUST-1258,27,Female,Lucknow,Tier 2,Website,Gold,43,6,"$3,267.43",4,Yes,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes
+CUST-1259,39,Male,Mumbai,Tier 1,Mobile App,Silver,82,8,"$1,316.31",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1260,43,Male,Lucknow,Tier 2,Website,Silver,56,2,$98.10,2,No,No,No,No,No,No,No,No,No,No,No
+CUST-1261,24,Female,Kolkata,Tier 1,Mobile App,Silver,6,6,$396.83,4,No,No,No,No,No,Yes,No,Yes,No,Yes,Yes
+CUST-1262,34,Male,Delhi,Tier 1,Website,Silver,60,5,"$1,303.23",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1263,18,Female,Mumbai,Tier 1,Mobile App,Platinum,15,6,$761.21,4,No,Yes,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1264,23,Female,Kolkata,Tier 1,Website,Platinum,46,4,$412.47,5,No,No,No,No,No,No,No,Yes,No,No,Yes
+CUST-1265,32,Male,Pune,Tier 2,Mobile App,Silver,19,28,"$7,860.25",5,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes
+CUST-1266,21,Male,Hyderabad,Tier 1,In-Store,Standard,273,7,"$1,254.68",3,Yes,Yes,Yes,No,No,No,No,No,No,No,No
+CUST-1267,52,Female,Mumbai,Tier 1,Mobile App,Gold,14,12,"$2,760.45",4,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes
+CUST-1268,19,Male,Mumbai,Tier 1,Mobile App,Standard,15,25,"$2,688.75",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1269,30,Female,Bengaluru,Tier 1,Website,Standard,121,10,"$1,173.86",2,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes,No
+CUST-1270,36,Male,Delhi,Tier 1,In-Store,Gold,2,1,$361.29,3,No,Yes,No,No,No,Yes,No,No,Yes,No,No
+CUST-1271,50,Female,Delhi,Tier 1,Website,Standard,54,8,"$1,656.31",1,No,No,No,No,No,Yes,Yes,Yes,No,No,No
+CUST-1272,19,Male,Delhi,Tier 1,Website,Standard,59,6,"$1,372.19",3,No,Yes,No,No,No,No,No,No,No,No,No
+CUST-1273,47,Female,Pune,Tier 2,In-Store,Standard,82,11,"$2,071.28",2,Yes,Yes,Yes,No,No,No,No,No,No,No,No
+CUST-1274,35,Male,Lucknow,Tier 2,In-Store,Gold,166,3,$483.70,2,No,No,No,No,No,No,No,Yes,No,No,No
+CUST-1275,24,Female,Bengaluru,Tier 1,Mobile App,Silver,168,8,"$1,194.60",3,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1276,,Male,Jaipur,Tier 2,Website,Silver,4,7,"$3,118.80",3,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes
+CUST-1277,37,Female,Bengaluru,Tier 1,,Standard,78,4,"$1,609.67",4,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes
+CUST-1278,28,Female,Kolkata,Tier 1,Social Commerce,Gold,47,20,"$2,288.23",5,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes
+CUST-1279,35,Male,Delhi,Tier 1,In-Store,Gold,47,5,$784.10,3,No,No,No,No,Yes,No,No,No,No,No,Yes
+CUST-1280,30,Male,Chennai,Tier 1,Mobile App,Standard,7,11,"$1,575.97",1,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1281,36,Male,Indore,Tier 3,Mobile App,Standard,48,8,"$1,966.29",3,Yes,Yes,No,No,No,Yes,No,No,Yes,Yes,No
+CUST-1282,42,Female,Chennai,Tier 1,Website,Standard,183,4,"$1,104.33",3,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1283,52,Female,Bengaluru,Tier 1,In-Store,Platinum,110,9,"$1,410.82",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1284,21,Female,Chennai,Tier 1,Website,Silver,27,5,,3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1285,58,Male,Mumbai,Tier 1,Website,Platinum,2,10,$873.04,4,No,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1286,18,Male,Jaipur,Tier 2,In-Store,Standard,21,1,$654.23,2,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No
+CUST-1287,33,Female,Kolkata,Tier 1,Mobile App,Gold,79,10,$582.52,4,No,Yes,No,Yes,No,No,No,No,No,No,Yes
+CUST-1288,41,Female,Bengaluru,Tier 1,In-Store,Gold,55,13,"$1,124.36",2,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No
+CUST-1289,38,Non-Binary,Chennai,Tier 1,Mobile App,Silver,28,7,"$1,282.66",4,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1290,5,Male,Chennai,Tier 1,Mobile App,Platinum,3,3,$996.41,4,No,No,No,Yes,No,No,Yes,No,No,Yes,Yes
+CUST-1291,32,Female,Mumbai,Tier 1,Website,Standard,26,4,"$2,162.37",3,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No
+CUST-1292,29,Male,Hyderabad,Tier 1,In-Store,Standard,29,4,$667.09,3,No,No,No,No,No,No,Yes,No,No,Yes,Yes
+CUST-1293,28,Male,Delhi,Tier 1,Mobile App,Silver,119,5,"$1,537.16",3,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No
+CUST-1294,44,Female,Hyderabad,Tier 1,Mobile App,Silver,47,7,"$1,286.68",4,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1295,38,Female,Pune,Tier 2,Social Commerce,Silver,17,5,"$1,385.61",3,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1296,27,Non-Binary,Pune,Tier 2,Mobile App,Standard,34,6,"$1,614.13",4,No,Yes,No,No,No,Yes,Yes,No,No,Yes,No
+CUST-1297,44,Male,Kolkata,Tier 1,Website,Silver,4,10,"$1,138.58",2,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1298,38,Male,Kolkata,Tier 1,Website,Standard,162,6,$650.70,3,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1299,43,Female,Mumbai,Tier 1,Website,Standard,21,8,$219.12,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1300,41,Female,Pune,Tier 2,Website,Silver,30,3,$973.23,3,Yes,Yes,No,Yes,No,No,No,No,No,No,No
+CUST-1301,25,Male,Delhi,Tier 1,Mobile App,Gold,20,1,"$1,412.73",5,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes
+CUST-1302,28,Male,Kolkata,Tier 1,Website,Standard,52,8,"$1,750.39",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1303,43,Male,Delhi,Tier 1,Mobile App,Standard,49,10,"$1,599.45",2,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1304,41,Female,Mumbai,Tier 1,Website,Standard,57,14,"$1,894.52",4,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1305,34,Male,Chennai,Tier 1,Mobile App,Standard,15,1,"$1,011.57",3,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1306,36,Male,Mumbai,Tier 1,Website,Gold,18,14,"$2,004.24",4,Yes,No,No,No,Yes,No,No,No,No,Yes,Yes
+CUST-1307,49,Male,Hyderabad,Tier 1,,Gold,7,12,"$1,038.22",3,Yes,Yes,No,No,Yes,No,No,No,No,No,No
+CUST-1308,28,Male,Delhi,Tier 1,Mobile App,Standard,48,2,$921.30,2,No,No,No,No,No,Yes,Yes,No,No,Yes,No
+CUST-1309,41,Male,Mumbai,Tier 1,Mobile App,Gold,2,15,"$2,371.93",5,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1310,32,Female,Kolkata,Tier 1,Mobile App,Gold,41,16,"$6,452.30",5,Yes,Yes,No,Yes,No,No,Yes,No,No,No,Yes
+CUST-1311,32,Male,Mumbai,Tier 1,In-Store,Gold,92,7,"$3,227.05",3,Yes,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes
+CUST-1312,47,Female,Delhi,Tier 1,Mobile App,Standard,100,5,$953.82,3,Yes,Yes,No,No,No,No,No,No,No,Yes,Yes
+CUST-1313,44,Male,Hyderabad,Tier 1,Social Commerce,Platinum,27,6,"$2,948.53",5,Yes,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1314,43,Female,Mumbai,Tier 1,Social Commerce,Standard,28,12,"$3,999.42",4,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes
+CUST-1315,49,Female,Pune,Tier 2,Website,Standard,4,7,$771.48,3,No,Yes,No,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1316,35,Female,Mumbai,Tier 1,Mobile App,Standard,50,20,"$1,882.56",4,Yes,No,No,Yes,No,No,No,Yes,No,No,No
+CUST-1317,42,Female,Delhi,Tier 1,Mobile App,Silver,78,4,$556.08,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1318,31,Male,Hyderabad,Tier 1,In-Store,Standard,13,5,"$1,806.67",5,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1319,38,Male,Delhi,Tier 1,Mobile App,Standard,25,2,$763.96,2,No,No,No,No,No,Yes,Yes,No,No,Yes,No
+CUST-1320,33,Female,Mumbai,Tier 1,Mobile App,Standard,83,9,"$2,406.80",4,Yes,No,No,No,No,No,Yes,Yes,No,Yes,No
+CUST-1321,36,Non-Binary,Bengaluru,Tier 1,Website,Gold,95,4,"$1,040.65",4,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1322,41,Female,Delhi,Tier 1,In-Store,Gold,13,4,"$1,377.98",3,Yes,No,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1323,25,Female,Pune,Tier 2,In-Store,Standard,36,4,"$1,070.57",3,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1324,,Female,Delhi,Tier 1,Mobile App,Gold,10,5,$891.99,5,No,No,Yes,No,No,No,No,No,No,No,Yes
+CUST-1325,23,Male,Pune,Tier 2,Website,Gold,5,5,"$1,838.20",2,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes
+CUST-1326,21,Male,Jaipur,Tier 2,Mobile App,Gold,109,3,$807.46,3,No,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes
+CUST-1327,47,Female,Bengaluru,Tier 1,Mobile App,Standard,78,5,"$1,650.68",5,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes
+CUST-1328,43,Female,Jaipur,Tier 2,In-Store,Silver,65,4,$834.52,3,Yes,No,No,No,No,No,No,No,No,No,No
+CUST-1329,41,Male,Bengaluru,Tier 1,Mobile App,Platinum,3,10,"$1,928.53",5,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1330,,Female,Indore,Tier 3,Mobile App,Silver,84,11,$969.50,4,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1331,34,Male,Mumbai,Tier 1,Mobile App,Standard,26,11,"$2,276.60",3,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No
+CUST-1332,25,Female,Hyderabad,Tier 1,In-Store,Silver,19,5,,4,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CUST-1333,35,Male,Kolkata,Tier 1,In-Store,Silver,36,3,"$1,573.21",4,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No
+CUST-1334,27,Male,Bengaluru,Tier 1,Website,Silver,5,5,"$1,482.09",4,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Yes
+CUST-1335,45,Female,Chennai,Tier 1,In-Store,Standard,64,4,,3,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1336,33,Male,Hyderabad,Tier 1,Mobile App,Standard,40,7,"$1,837.06",5,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1337,25,Female,Mumbai,Tier 1,Website,Gold,10,1,$874.86,3,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1338,31,Female,Delhi,Tier 1,Mobile App,Gold,10,7,"$1,802.30",5,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Yes
+CUST-1339,39,Female,Hyderabad,Tier 1,Mobile App,Standard,10,23,"$1,463.15",5,No,No,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1340,28,Male,Chennai,Tier 1,Website,Platinum,3,6,"$1,462.66",3,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1341,25,Male,Indore,Tier 3,Social Commerce,Standard,40,8,"$1,807.25",4,No,No,No,No,No,No,Yes,No,Yes,No,Yes
+CUST-1342,37,Male,Hyderabad,Tier 1,Mobile App,Silver,83,8,$744.74,2,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1343,37,Non-Binary,Lucknow,Tier 2,Mobile App,Gold,1,5,$946.09,4,No,Yes,No,No,No,No,No,Yes,No,Yes,Yes
+CUST-1344,29,Female,Hyderabad,Tier 1,Mobile App,Gold,3,8,$996.54,4,Yes,No,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1345,29,Female,Delhi,Tier 1,Mobile App,Platinum,39,3,"$1,563.38",2,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1346,37,Female,Mumbai,Tier 1,Social Commerce,Standard,78,4,"$1,046.26",1,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No
+CUST-1347,19,Female,Pune,Tier 2,Website,Gold,18,11,$512.92,3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1348,19,Female,Chennai,Tier 1,Website,Standard,20,5,"$1,232.00",3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1349,27,Male,Mumbai,Tier 1,In-Store,Silver,41,4,,4,No,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1350,32,Female,Bengaluru,Tier 1,Mobile App,Gold,15,22,"$2,473.21",3,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes
+CUST-1351,38,Male,Lucknow,Tier 2,Website,Silver,2,13,"$2,821.24",4,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1352,51,Female,Kolkata,Tier 1,Website,Standard,60,1,"$1,567.77",2,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1353,44,Female,Bengaluru,Tier 1,Website,Gold,45,10,"$1,601.98",5,Yes,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1354,33,Female,Bengaluru,Tier 1,Social Commerce,Standard,40,3,"$3,068.74",4,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,No
+CUST-1355,34,Male,Delhi,Tier 1,In-Store,Standard,61,5,$654.62,3,No,No,No,No,Yes,Yes,No,No,No,No,No
+CUST-1356,23,Male,Bengaluru,Tier 1,Mobile App,Silver,51,3,"$1,457.48",4,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1357,34,Male,Bengaluru,Tier 1,In-Store,Silver,11,3,"$1,149.62",3,No,No,No,No,No,No,Yes,No,Yes,No,No
+CUST-1358,31,Male,Mumbai,Tier 1,Mobile App,Gold,20,12,"$1,647.22",3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1359,38,Male,Hyderabad,Tier 1,Mobile App,Standard,7,10,"$1,722.04",5,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1360,25,Female,Bengaluru,Tier 1,Mobile App,Standard,7,16,"$5,971.01",5,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CUST-1361,40,Female,Pune,Tier 2,Mobile App,Gold,51,20,"$2,328.57",4,No,No,No,No,No,Yes,Yes,No,No,No,No
+CUST-1362,51,Male,Jaipur,Tier 2,Website,Silver,89,4,"$1,615.45",2,Yes,Yes,No,No,No,No,No,Yes,Yes,No,No
+CUST-1363,33,Male,Delhi,Tier 1,Website,Standard,149,10,"$1,437.61",3,No,No,Yes,No,No,No,Yes,Yes,No,No,Yes
+CUST-1364,39,Male,Chennai,Tier 1,Social Commerce,Silver,45,3,$922.97,3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1365,42,Female,Kolkata,Tier 1,Website,Silver,10,9,"$3,667.50",5,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes
+CUST-1366,30,Female,Jaipur,Tier 2,Website,Silver,6,6,$673.70,3,No,Yes,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1367,37,Female,Delhi,Tier 1,Mobile App,Silver,76,5,"$1,348.52",5,Yes,No,Yes,No,No,No,No,No,No,No,Yes
+CUST-1368,35,Female,Chennai,Tier 1,Mobile App,Gold,39,15,"$1,794.56",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1369,36,Non-Binary,Chennai,Tier 1,Website,Gold,44,16,"$9,245.81",4,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1370,26,Female,Delhi,Tier 1,Website,Silver,69,4,"$2,006.26",2,No,No,No,No,No,No,Yes,Yes,No,Yes,No
+CUST-1371,35,Male,Mumbai,Tier 1,In-Store,Standard,55,16,"$3,582.00",4,Yes,Yes,No,Yes,No,No,No,No,No,No,Yes
+CUST-1372,40,Female,Chennai,Tier 1,Mobile App,Gold,81,1,"$2,334.68",4,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes
+CUST-1373,50,Male,Hyderabad,Tier 1,Mobile App,Silver,3,10,"$1,213.83",4,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1374,45,Female,Delhi,Tier 1,Website,Silver,62,1,$226.90,4,No,No,No,No,No,No,No,Yes,No,Yes,No
+CUST-1375,58,Male,Chennai,Tier 1,Mobile App,Standard,86,1,$938.17,3,No,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1376,26,Female,Bengaluru,Tier 1,Mobile App,Gold,16,7,$220.56,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1377,44,Female,Hyderabad,Tier 1,In-Store,Silver,47,8,"$1,074.98",3,No,Yes,No,Yes,No,Yes,No,No,No,No,No
+CUST-1378,37,Female,Delhi,Tier 1,Mobile App,Standard,17,6,$517.99,2,No,Yes,No,No,No,Yes,No,Yes,No,No,No
+CUST-1379,59,Female,Jaipur,Tier 2,Website,Standard,143,12,"$3,185.74",3,No,No,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1380,26,Male,Delhi,Tier 1,Mobile App,Gold,2,6,$963.94,5,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1381,25,Male,Bengaluru,Tier 1,Mobile App,Standard,40,13,"$1,513.90",3,Yes,Yes,No,No,No,No,No,No,No,No,No
+CUST-1382,28,Male,Mumbai,Tier 1,Mobile App,Platinum,9,4,"$1,957.80",4,No,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1383,18,Male,Mumbai,Tier 1,In-Store,Silver,57,6,"$1,788.77",3,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1384,29,Female,Kolkata,Tier 1,Mobile App,Silver,9,6,"$1,803.09",4,No,No,Yes,No,No,No,Yes,No,No,No,Yes
+CUST-1385,26,Male,Delhi,Tier 1,In-Store,Standard,13,19,"$2,030.84",4,No,Yes,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1386,36,Non-Binary,Pune,Tier 2,Mobile App,Standard,31,14,"$2,288.67",5,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes
+CUST-1387,38,Female,Mumbai,Tier 1,In-Store,Platinum,111,9,"$1,780.86",5,No,No,No,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1388,55,Female,Bengaluru,Tier 1,Mobile App,Standard,11,21,"$2,897.79",4,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1389,45,Male,Bengaluru,Tier 1,Website,Gold,8,12,"$1,920.81",3,No,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1390,28,Female,Mumbai,Tier 1,Website,Standard,65,4,"$1,211.60",3,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1391,25,Female,Mumbai,Tier 1,Social Commerce,Standard,32,9,"$2,200.11",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1392,40,Female,Bengaluru,Tier 1,Mobile App,Standard,110,7,"$1,227.41",2,No,No,No,No,No,No,No,Yes,No,No,No
+CUST-1393,20,Female,Kolkata,Tier 1,,Silver,8,5,"$1,968.92",3,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CUST-1394,55,Female,Bengaluru,Tier 1,Mobile App,Platinum,47,13,"$3,617.18",4,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1395,47,Male,Kolkata,Tier 1,In-Store,Standard,12,17,"$1,303.00",5,No,No,No,No,No,No,No,No,No,Yes,Yes
+CUST-1396,29,Female,Chennai,Tier 1,Website,Standard,8,11,"$1,345.24",4,No,No,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1397,18,Male,Mumbai,Tier 1,In-Store,Standard,52,30,"$1,826.52",4,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1398,49,Male,Bengaluru,Tier 1,Mobile App,Silver,41,18,"$3,454.84",5,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes
+CUST-1399,33,Male,Indore,Tier 3,Mobile App,Standard,64,8,"$1,735.80",4,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1400,48,Male,Kolkata,Tier 1,Mobile App,Gold,17,5,"$1,441.58",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1401,18,Male,Chennai,Tier 1,Social Commerce,Silver,27,8,"$1,609.66",2,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No
+CUST-1402,28,Male,Delhi,Tier 1,Website,Silver,24,2,"$1,122.93",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1403,35,Female,Pune,Tier 2,Social Commerce,Standard,187,4,"$1,688.46",3,Yes,No,No,No,Yes,Yes,No,No,No,No,No
+CUST-1404,35,Female,Pune,Tier 2,Mobile App,Platinum,16,10,"$1,281.78",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1405,30,Female,Kolkata,Tier 1,Website,Standard,16,2,"$1,503.13",4,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No
+CUST-1406,41,Male,Indore,Tier 3,Website,Standard,20,24,"$3,043.47",2,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1407,23,Male,Mumbai,Tier 1,Mobile App,Silver,38,6,"$2,263.79",5,No,Yes,No,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1408,33,Female,Mumbai,Tier 1,In-Store,Silver,14,1,"$1,896.43",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1409,36,Male,Pune,Tier 2,Social Commerce,Standard,112,16,"$1,504.63",4,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1410,40,Male,Pune,Tier 2,In-Store,Standard,14,4,"$2,044.27",5,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No
+CUST-1411,42,Female,Mumbai,Tier 1,In-Store,Gold,102,11,"$1,519.37",2,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1412,22,Male,Delhi,Tier 1,Mobile App,Standard,5,10,"$1,409.33",4,No,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+CUST-1413,18,Female,Mumbai,Tier 1,Mobile App,Gold,49,11,"$3,105.92",4,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes
+CUST-1414,49,Female,Delhi,Tier 1,Social Commerce,Silver,107,25,"$3,357.02",4,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1415,38,Male,Pune,Tier 2,Mobile App,Standard,9,11,"$2,255.71",4,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes
+CUST-1416,26,Male,Kolkata,Tier 1,In-Store,Silver,156,3,"$1,139.78",3,Yes,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1417,52,Female,Bengaluru,Tier 1,In-Store,Standard,28,16,"$2,221.41",5,No,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1418,36,Male,Bengaluru,Tier 1,Website,Gold,132,3,"$1,366.09",4,Yes,Yes,No,Yes,No,No,No,No,No,Yes,Yes
+CUST-1419,47,Male,Mumbai,Tier 1,Social Commerce,Silver,51,10,"$1,641.50",3,No,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No
+CUST-1420,35,Non-Binary,Delhi,Tier 1,Mobile App,Standard,17,6,$497.11,5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1421,57,Male,Chennai,Tier 1,Mobile App,Silver,10,4,$940.78,2,Yes,Yes,No,Yes,No,No,No,No,No,No,No
+CUST-1422,54,Female,Indore,Tier 3,Mobile App,Platinum,17,5,"$1,779.96",4,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1423,32,Non-Binary,Pune,Tier 2,Website,Standard,5,2,$95.96,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1424,45,Male,Mumbai,Tier 1,Mobile App,Platinum,7,7,,3,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1425,42,Male,Jaipur,Tier 2,Mobile App,Standard,5,14,$966.00,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1426,50,Male,Pune,Tier 2,In-Store,Standard,25,11,"$1,680.07",2,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes
+CUST-1427,24,Male,Pune,Tier 2,Social Commerce,Standard,72,5,"$1,269.92",5,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No
+CUST-1428,42,Male,Bengaluru,Tier 1,Mobile App,Standard,7,3,$287.64,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1429,46,Female,Bengaluru,Tier 1,Mobile App,Standard,7,10,"$1,660.36",4,Yes,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1430,18,Male,Delhi,Tier 1,Social Commerce,Standard,47,11,,5,No,No,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1431,21,Female,Mumbai,Tier 1,Mobile App,Platinum,10,12,"$1,449.88",5,No,Yes,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1432,18,Non-Binary,Delhi,Tier 1,Mobile App,Gold,5,6,$874.85,5,No,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1433,32,Female,Delhi,Tier 1,Mobile App,Gold,9,4,"$1,157.65",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1434,42,Female,Kolkata,Tier 1,Website,Standard,116,3,"$1,592.96",2,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1435,51,Male,Hyderabad,Tier 1,Mobile App,Standard,78,6,"$1,389.83",3,No,No,No,No,No,Yes,No,Yes,No,Yes,No
+CUST-1436,35,Female,Kolkata,Tier 1,Social Commerce,Standard,20,2,$238.58,3,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1437,52,Female,Mumbai,Tier 1,Website,Silver,48,5,"$1,891.59",4,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No
+CUST-1438,19,Male,Lucknow,Tier 2,Website,Platinum,35,18,"$3,328.86",5,No,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1439,18,Male,Lucknow,Tier 2,Mobile App,Standard,51,6,"$1,436.55",2,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1440,34,Female,Pune,Tier 2,Website,Standard,52,12,"$2,311.72",4,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1441,39,Male,Indore,Tier 3,Website,Silver,45,3,"$1,200.88",4,No,No,No,Yes,No,Yes,Yes,Yes,No,No,Yes
+CUST-1442,34,Male,Kolkata,Tier 1,In-Store,Standard,14,2,$276.83,4,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1443,18,Male,Indore,Tier 3,In-Store,Standard,2,1,"$1,436.19",3,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No
+CUST-1444,34,Male,Mumbai,Tier 1,Website,Silver,28,14,"$2,995.26",5,No,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1445,20,Female,Bengaluru,Tier 1,Social Commerce,Silver,100,7,$570.64,4,No,No,No,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1446,42,Female,Delhi,Tier 1,In-Store,Standard,38,5,"$1,143.33",4,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1447,39,Female,Delhi,Tier 1,In-Store,Standard,81,2,$794.43,3,No,Yes,No,No,No,No,Yes,No,Yes,No,No
+CUST-1448,24,Male,Mumbai,Tier 1,Mobile App,Platinum,216,6,"$1,069.28",3,No,No,No,No,No,No,Yes,Yes,No,Yes,No
+CUST-1449,29,Male,Chennai,Tier 1,Mobile App,Standard,9,3,$233.79,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1450,23,Female,Pune,Tier 2,Mobile App,Standard,53,2,$204.72,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1451,34,Male,Kolkata,Tier 1,Website,Standard,51,9,"$1,414.97",5,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1452,45,Male,Mumbai,Tier 1,Mobile App,Standard,176,7,"$1,12,400.50",3,No,No,No,Yes,No,Yes,No,No,Yes,No,No
+CUST-1453,24,Female,Pune,Tier 2,Mobile App,Standard,191,6,$539.64,5,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1454,40,Male,Chennai,Tier 1,In-Store,Gold,53,2,$981.21,2,Yes,No,No,No,No,Yes,No,No,No,No,No
+CUST-1455,29,Female,Bengaluru,Tier 1,In-Store,Standard,13,12,"$1,657.27",4,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes,No
+CUST-1456,26,Male,Chennai,Tier 1,Social Commerce,Standard,73,6,,4,No,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1457,33,Male,Delhi,Tier 1,Mobile App,Silver,6,3,"$1,473.46",3,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes
+CUST-1458,23,Male,Bengaluru,Tier 1,Website,Silver,69,11,"$2,399.36",5,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes
+CUST-1459,28,Non-Binary,Lucknow,Tier 2,Mobile App,Gold,109,9,$292.82,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1460,21,Female,Delhi,Tier 1,Mobile App,Gold,22,4,"$1,319.27",5,Yes,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CUST-1461,56,Female,Bengaluru,Tier 1,Mobile App,Standard,45,1,"$1,019.36",4,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No
+CUST-1462,,Female,Jaipur,Tier 2,Mobile App,Gold,26,12,"$2,371.45",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1463,27,Male,Hyderabad,Tier 1,Website,Silver,26,7,$690.00,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1464,37,Female,Mumbai,Tier 1,In-Store,Platinum,17,4,$515.45,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1465,33,Male,Mumbai,Tier 1,Mobile App,Silver,65,4,"$1,336.40",5,No,No,No,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1466,32,Female,Mumbai,Tier 1,In-Store,Platinum,124,1,"$1,185.16",3,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1467,41,Male,Chennai,Tier 1,Website,Gold,128,3,$609.20,4,No,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1468,43,Female,Bengaluru,Tier 1,Mobile App,Standard,9,1,$816.49,5,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1469,29,Male,Mumbai,Tier 1,Website,Silver,94,9,"$1,105.79",4,No,No,No,Yes,No,No,No,No,Yes,No,Yes
+CUST-1470,28,Male,Lucknow,Tier 2,Mobile App,Platinum,61,4,"$1,277.63",3,No,No,No,No,No,No,Yes,No,Yes,No,No
+CUST-1471,31,Female,Kolkata,Tier 1,Website,Gold,14,20,"$3,727.98",4,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes
+CUST-1472,18,Male,Delhi,Tier 1,Website,Standard,4,3,"$1,966.09",4,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No
+CUST-1473,18,Male,Kolkata,Tier 1,Mobile App,Silver,15,10,"$2,783.82",3,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No
+CUST-1474,50,Male,Chennai,Tier 1,Mobile App,Standard,110,14,"$2,301.07",5,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes
+CUST-1475,53,Male,Mumbai,Tier 1,Website,Standard,46,8,"$1,664.35",4,No,No,No,No,No,No,Yes,Yes,No,Yes,Yes
+CUST-1476,32,Female,Delhi,Tier 1,Social Commerce,Standard,58,11,$983.56,5,No,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1477,41,Female,Pune,Tier 2,Mobile App,Standard,14,15,"$1,771.23",3,No,No,No,No,No,Yes,No,Yes,Yes,No,No
+CUST-1478,38,Female,Bengaluru,Tier 1,In-Store,Gold,58,3,$662.76,5,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,Yes
+CUST-1479,68,Female,Kolkata,Tier 1,Website,Standard,2,4,"$1,547.72",5,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes,Yes
+CUST-1480,47,Male,Bengaluru,Tier 1,Social Commerce,Gold,22,12,"$3,311.62",4,Yes,No,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1481,33,Female,Mumbai,Tier 1,In-Store,Standard,45,10,$930.17,4,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No
+CUST-1482,24,Male,Delhi,Tier 1,Website,Standard,8,17,"$2,567.41",4,No,No,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1483,18,Male,Bengaluru,Tier 1,Website,Standard,78,6,"$1,152.18",4,Yes,No,No,No,No,No,No,No,No,No,Yes
+CUST-1484,37,Female,Delhi,Tier 1,In-Store,Standard,13,7,"$1,414.65",3,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes
+CUST-1485,26,Male,Mumbai,Tier 1,Mobile App,Standard,48,10,"$1,528.72",4,No,No,No,No,No,No,Yes,No,No,No,No
+CUST-1486,19,Female,Pune,Tier 2,Mobile App,Standard,24,2,$875.45,5,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1487,27,Male,Indore,Tier 3,Mobile App,Silver,41,7,$380.31,4,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1488,23,Female,Pune,Tier 2,,Standard,6,4,"$1,351.45",3,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1489,53,Female,Jaipur,Tier 2,In-Store,Standard,1,2,"$1,715.27",1,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No
+CUST-1490,44,Female,Delhi,Tier 1,Mobile App,Standard,109,26,"$9,750.69",2,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1491,34,Female,Indore,Tier 3,Website,Gold,15,3,"$1,408.17",5,No,No,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1492,51,Female,Delhi,Tier 1,Website,Gold,78,16,"$3,077.95",5,Yes,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1493,35,Male,Lucknow,Tier 2,Mobile App,Silver,331,3,,4,No,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1494,25,Female,Indore,Tier 3,Social Commerce,Standard,11,5,"$1,418.33",4,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes
+CUST-1495,51,Male,Hyderabad,Tier 1,Mobile App,Standard,14,4,$989.09,3,No,No,No,No,No,Yes,Yes,No,No,No,No
+CUST-1496,40,Female,Indore,Tier 3,Mobile App,Platinum,49,2,$825.93,3,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1497,,Female,Kolkata,Tier 1,Website,Standard,152,23,"$4,980.80",4,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No
+CUST-1498,32,Female,Delhi,Tier 1,In-Store,Standard,112,9,"$2,080.85",2,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No
+CUST-1499,25,Male,Bengaluru,Tier 1,Mobile App,Standard,32,10,"$2,327.50",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1500,19,Male,Chennai,Tier 1,Website,Standard,72,12,"$1,341.36",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1501,45,Female,Mumbai,Tier 1,Website,Standard,7,4,"$1,180.90",5,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1502,56,Male,Chennai,Tier 1,Mobile App,Gold,171,11,"$2,913.46",4,No,No,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes
+CUST-1503,19,Male,Indore,Tier 3,Mobile App,Standard,151,4,"$1,022.21",3,No,No,No,No,No,No,Yes,Yes,No,Yes,No
+CUST-1504,41,Male,Delhi,Tier 1,Website,Silver,9,22,"$1,674.69",2,Yes,Yes,No,No,No,Yes,No,No,No,No,No
+CUST-1505,27,Female,Pune,Tier 2,Mobile App,Standard,17,10,"$2,715.99",5,Yes,No,No,Yes,Yes,No,No,No,No,No,No
+CUST-1506,29,Female,Jaipur,Tier 2,Social Commerce,Standard,5,3,"$1,856.97",5,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes
+CUST-1507,28,Male,Lucknow,Tier 2,In-Store,Gold,15,23,"$3,040.96",5,No,No,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1508,25,Male,Indore,Tier 3,Social Commerce,Standard,77,7,$805.10,4,No,No,No,No,No,No,No,No,Yes,Yes,Yes
+CUST-1509,35,Male,Kolkata,Tier 1,Mobile App,Gold,22,21,"$7,733.73",4,No,No,No,No,No,No,No,Yes,No,Yes,Yes
+CUST-1510,25,Female,Indore,Tier 3,Social Commerce,Silver,5,3,$672.70,5,No,No,No,No,No,No,No,Yes,Yes,Yes,Yes
+CUST-1511,37,Female,Hyderabad,Tier 1,,Standard,19,3,"$1,462.45",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1512,,Male,Delhi,Tier 1,Mobile App,Platinum,180,6,"$1,238.36",3,Yes,No,No,No,No,No,No,No,No,No,No
+CUST-1513,32,Male,Kolkata,Tier 1,Mobile App,Standard,45,7,"$1,015.75",4,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1514,25,Male,Hyderabad,Tier 1,Mobile App,Gold,25,14,"$3,957.07",5,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Yes
+CUST-1515,28,Female,Delhi,Tier 1,Website,Standard,9,8,"$1,568.36",4,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1516,43,Female,Chennai,Tier 1,Website,Gold,193,16,"$1,988.68",4,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No
+CUST-1517,40,Male,Chennai,Tier 1,Mobile App,Standard,78,12,"$2,549.65",4,No,No,Yes,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1518,24,Male,Delhi,Tier 1,Website,Silver,15,5,$782.68,1,No,No,Yes,No,No,Yes,No,Yes,No,Yes,No
+CUST-1519,36,Male,Kolkata,Tier 1,Mobile App,Gold,4,20,"$7,347.74",4,No,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1520,43,Female,Pune,Tier 2,Website,Platinum,3,7,"$1,342.31",4,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1521,18,Male,Kolkata,Tier 1,Mobile App,Gold,6,10,$433.49,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1522,40,Female,Mumbai,Tier 1,In-Store,Gold,40,5,$235.51,3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1523,27,Female,Mumbai,Tier 1,In-Store,Gold,119,4,$193.48,5,No,No,No,No,No,No,No,No,No,No,No
+CUST-1524,41,Male,Bengaluru,Tier 1,Website,Standard,31,27,"$2,484.76",4,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1525,26,Male,Lucknow,Tier 2,Mobile App,Standard,84,11,"$1,611.90",4,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1526,18,Male,Delhi,Tier 1,Mobile App,Standard,27,2,$732.36,2,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1527,18,Female,Chennai,Tier 1,In-Store,Standard,56,10,"$2,764.49",2,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1528,35,Female,Delhi,Tier 1,Mobile App,Standard,60,4,$802.11,2,No,No,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1529,37,Female,Bengaluru,Tier 1,Mobile App,Silver,9,7,"$4,529.96",5,No,Yes,No,No,No,No,No,No,Yes,No,Yes
+CUST-1530,25,Female,Pune,Tier 2,Mobile App,Standard,21,10,"$2,324.34",5,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Yes
+CUST-1531,42,Male,Hyderabad,Tier 1,Website,Silver,46,5,"$1,826.49",3,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No
+CUST-1532,18,Female,Mumbai,Tier 1,Website,Standard,4,2,$810.04,3,No,No,No,Yes,Yes,No,Yes,No,No,Yes,Yes
+CUST-1533,34,Female,Bengaluru,Tier 1,In-Store,Standard,21,16,"$2,576.99",3,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No
+CUST-1534,21,Male,Mumbai,Tier 1,Mobile App,Silver,35,13,"$1,546.07",4,No,No,No,No,No,Yes,No,No,Yes,No,No
+CUST-1535,27,Non-Binary,Kolkata,Tier 1,Mobile App,Gold,252,2,$514.36,4,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1536,35,Female,Chennai,Tier 1,In-Store,Gold,29,6,$501.21,3,No,No,No,No,Yes,No,No,No,No,No,Yes
+CUST-1537,25,Female,Mumbai,Tier 1,In-Store,Silver,77,2,"$1,088.56",3,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,No
+CUST-1538,30,Female,Delhi,Tier 1,Mobile App,Standard,26,6,"$1,581.72",4,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes
+CUST-1539,46,Female,Bengaluru,Tier 1,Website,Silver,72,9,"$1,093.35",5,No,No,No,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1540,28,Female,Lucknow,Tier 2,Mobile App,Standard,41,4,"$1,176.95",1,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1541,44,Male,Indore,Tier 3,Social Commerce,Standard,98,10,"$1,148.22",4,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1542,22,Male,Mumbai,Tier 1,Mobile App,Standard,24,1,"$1,832.77",3,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1543,40,Female,Hyderabad,Tier 1,Social Commerce,Standard,42,4,"$1,229.16",4,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1544,50,Male,Bengaluru,Tier 1,Website,Standard,45,2,$364.22,4,No,No,No,No,No,No,No,Yes,No,Yes,No
+CUST-1545,18,Male,Bengaluru,Tier 1,Website,Platinum,25,7,"$2,418.97",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1546,26,Male,Hyderabad,Tier 1,Mobile App,Platinum,8,27,"$4,744.21",4,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes
+CUST-1547,41,Male,Lucknow,Tier 2,Website,Standard,5,2,$263.25,3,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1548,32,Female,Lucknow,Tier 2,Mobile App,Standard,1,5,"$1,834.99",5,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1549,39,Female,Kolkata,Tier 1,Mobile App,Standard,94,1,$588.86,4,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No
+CUST-1550,28,Male,Bengaluru,Tier 1,Website,Standard,13,4,"$1,206.75",3,Yes,Yes,No,No,Yes,No,No,No,No,Yes,No
+CUST-1551,35,Male,Pune,Tier 2,Social Commerce,Platinum,11,6,"$2,231.38",5,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1552,33,Male,Delhi,Tier 1,Website,Standard,60,8,"$1,589.89",2,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No
+CUST-1553,47,Female,Kolkata,Tier 1,In-Store,Gold,18,7,"$1,505.15",4,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No
+CUST-1554,,Female,Bengaluru,Tier 1,Mobile App,Standard,32,9,"$1,651.92",2,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1555,38,Male,Chennai,Tier 1,Mobile App,Platinum,8,3,$614.61,5,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1556,30,Female,Delhi,Tier 1,Mobile App,Standard,145,11,"$1,537.66",4,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1557,29,Female,Delhi,Tier 1,Website,Gold,86,2,"$1,112.78",1,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Yes,No
+CUST-1558,30,Female,Lucknow,Tier 2,Social Commerce,Standard,90,8,"$1,660.87",2,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No
+CUST-1559,39,Female,Mumbai,Tier 1,Website,Silver,24,15,"$3,378.95",4,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Yes
+CUST-1560,30,Male,Kolkata,Tier 1,Mobile App,Standard,65,7,"$1,575.44",5,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Yes
+CUST-1561,38,Female,Delhi,Tier 1,Mobile App,Standard,7,14,$970.11,5,No,Yes,Yes,No,No,No,No,Yes,No,No,No
+CUST-1562,57,Male,Mumbai,Tier 1,Website,Platinum,1,10,"$3,086.75",3,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1563,44,Female,Mumbai,Tier 1,Mobile App,Platinum,1,11,"$2,813.21",3,Yes,No,Yes,No,No,No,No,No,Yes,Yes,Yes
+CUST-1564,31,Female,Delhi,Tier 1,In-Store,Gold,40,2,"$1,497.94",3,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes
+CUST-1565,48,Female,Jaipur,Tier 2,In-Store,Silver,28,11,"$2,180.54",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1566,30,Female,Delhi,Tier 1,Website,Gold,33,3,"$1,176.81",5,No,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1567,18,Male,Lucknow,Tier 2,Mobile App,Standard,1,5,$238.29,4,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1568,23,Female,Chennai,Tier 1,Mobile App,Standard,25,27,"$2,656.39",2,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No
+CUST-1569,18,Non-Binary,Bengaluru,Tier 1,Mobile App,Standard,57,9,"$2,826.81",5,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1570,31,Female,Chennai,Tier 1,Mobile App,Silver,27,17,"$1,560.27",3,No,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CUST-1571,35,Male,Kolkata,Tier 1,Mobile App,Standard,60,7,$577.67,3,No,No,No,No,No,No,No,Yes,Yes,No,No
+CUST-1572,53,Male,Hyderabad,Tier 1,Website,Standard,12,3,"$1,029.28",5,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1573,38,Male,Delhi,Tier 1,Website,Silver,76,2,"$1,060.43",1,No,No,No,No,No,Yes,Yes,Yes,No,No,No
+CUST-1574,32,Female,Bengaluru,Tier 1,Mobile App,Gold,40,3,,4,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No
+CUST-1575,44,Female,Jaipur,Tier 2,Mobile App,Standard,11,3,"$1,086.51",5,No,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No
+CUST-1576,18,Male,Lucknow,Tier 2,Mobile App,Standard,13,7,"$1,709.80",4,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1577,37,Female,Jaipur,Tier 2,Mobile App,Standard,45,12,"$3,086.59",3,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No
+CUST-1578,43,Female,Bengaluru,Tier 1,In-Store,Standard,80,3,$248.58,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1579,18,Female,Pune,Tier 2,Mobile App,Standard,25,8,"$1,736.54",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1580,47,Female,Kolkata,Tier 1,Mobile App,Silver,14,1,$555.77,4,No,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1581,38,Female,Kolkata,Tier 1,Mobile App,Silver,91,8,"$1,261.78",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1582,30,Female,Delhi,Tier 1,In-Store,Silver,50,10,"$1,219.65",4,Yes,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1583,41,Male,Chennai,Tier 1,Website,Standard,27,7,$979.30,4,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes
+CUST-1584,59,Female,Delhi,Tier 1,Mobile App,Gold,31,7,"$1,898.71",3,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1585,37,Female,Bengaluru,Tier 1,Website,Standard,11,3,$438.48,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1586,37,Female,Jaipur,Tier 2,In-Store,Silver,45,15,"$1,186.85",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1587,29,Female,Delhi,Tier 1,Social Commerce,Gold,20,12,"$3,663.97",3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1588,25,Female,Mumbai,Tier 1,Mobile App,Standard,245,12,"$2,377.49",4,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No
+CUST-1589,44,Male,Mumbai,Tier 1,In-Store,Standard,30,23,"$3,035.40",1,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1590,25,Male,Lucknow,Tier 2,Social Commerce,Gold,30,11,"$1,273.29",3,No,No,No,No,No,No,Yes,No,Yes,No,Yes
+CUST-1591,35,Male,Kolkata,Tier 1,Social Commerce,Standard,38,16,$575.36,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1592,29,Male,Bengaluru,Tier 1,Website,Silver,112,8,$217.80,4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1593,40,Female,Pune,Tier 2,,Standard,73,6,"$2,052.00",4,Yes,No,No,No,No,No,Yes,No,Yes,No,Yes
+CUST-1594,38,Non-Binary,Pune,Tier 2,Mobile App,Silver,27,4,"$1,028.25",4,Yes,Yes,No,Yes,No,No,No,No,No,Yes,Yes
+CUST-1595,46,Male,Bengaluru,Tier 1,In-Store,Standard,58,13,"$3,358.84",4,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1596,29,Male,Hyderabad,Tier 1,Website,Standard,40,10,$129.00,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1597,32,Female,Pune,Tier 2,Website,Silver,31,26,"$6,942.34",4,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1598,,Male,Chennai,Tier 1,Website,Standard,10,2,"$1,637.69",2,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1599,30,Female,Mumbai,Tier 1,In-Store,Standard,29,9,"$2,236.56",3,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No
+CUST-1600,39,Female,Jaipur,Tier 2,In-Store,Standard,13,11,"$1,369.46",2,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1601,43,Female,Kolkata,Tier 1,Mobile App,Standard,111,3,"$1,794.44",4,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes
+CUST-1602,24,Male,Delhi,Tier 1,In-Store,Standard,19,5,$343.65,2,No,No,No,No,No,No,No,No,No,Yes,No
+CUST-1603,44,Male,Bengaluru,Tier 1,Website,Standard,137,5,$945.21,3,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1604,49,Female,Mumbai,Tier 1,In-Store,Platinum,35,8,"$1,644.02",4,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes
+CUST-1605,39,Female,Mumbai,Tier 1,Website,Standard,45,10,"$1,478.20",4,Yes,Yes,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1606,55,Male,Hyderabad,Tier 1,Mobile App,Silver,36,3,$508.87,4,No,No,No,No,No,Yes,No,Yes,No,No,No
+CUST-1607,26,Female,Mumbai,Tier 1,Social Commerce,Standard,7,12,"$2,535.72",4,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes
+CUST-1608,21,Male,Bengaluru,Tier 1,Mobile App,Standard,22,9,$970.08,4,Yes,No,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1609,18,Female,Kolkata,Tier 1,In-Store,Platinum,5,8,"$1,846.46",5,No,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1610,51,Male,Mumbai,Tier 1,Website,Standard,44,3,$95.26,4,No,Yes,No,No,No,No,No,No,No,No,No
+CUST-1611,42,Female,Indore,Tier 3,Website,Platinum,27,19,"$6,392.43",4,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1612,34,Male,Delhi,Tier 1,Mobile App,Standard,68,6,"$2,592.45",4,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No
+CUST-1613,38,Male,Delhi,Tier 1,Website,Gold,12,18,"$1,808.17",2,Yes,No,No,Yes,No,No,No,No,Yes,No,Yes
+CUST-1614,22,Male,Delhi,Tier 1,Mobile App,Silver,9,5,"$2,744.52",4,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes
+CUST-1615,61,Male,Delhi,Tier 1,Mobile App,Gold,24,7,"$2,193.89",5,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes
+CUST-1616,36,Female,Mumbai,Tier 1,Mobile App,Silver,118,7,"$1,270.81",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1617,36,Non-Binary,Hyderabad,Tier 1,Mobile App,Silver,56,9,$850.80,3,No,No,No,Yes,Yes,Yes,No,No,No,No,No
+CUST-1618,42,Male,Indore,Tier 3,Social Commerce,Standard,25,6,"$1,517.54",5,No,No,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1619,40,Male,Delhi,Tier 1,Social Commerce,Standard,33,2,"$1,790.71",4,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1620,37,Female,Chennai,Tier 1,Mobile App,Platinum,4,12,"$1,992.72",5,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes
+CUST-1621,26,Female,Hyderabad,Tier 1,In-Store,Standard,188,10,"$3,718.56",5,Yes,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1622,40,Female,Pune,Tier 2,Mobile App,Standard,50,4,"$2,547.19",4,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No
+CUST-1623,55,Male,Bengaluru,Tier 1,Website,Gold,16,7,"$1,753.32",5,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1624,49,Male,Delhi,Tier 1,In-Store,Standard,40,12,"$1,096.19",5,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes
+CUST-1625,52,Female,Bengaluru,Tier 1,Social Commerce,Platinum,6,4,"$1,357.87",2,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No
+CUST-1626,29,Male,Hyderabad,Tier 1,Mobile App,Gold,152,4,"$1,491.42",3,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1627,24,Female,Pune,Tier 2,In-Store,Silver,9,2,"$1,438.61",2,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1628,33,Male,Delhi,Tier 1,Mobile App,Gold,47,8,"$1,372.11",3,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1629,35,Female,Bengaluru,Tier 1,Social Commerce,Standard,13,31,"$1,014.32",5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1630,47,Male,Jaipur,Tier 2,Mobile App,Standard,57,5,$637.41,4,No,No,No,No,No,No,No,Yes,Yes,Yes,Yes
+CUST-1631,18,Female,Pune,Tier 2,Website,Silver,68,2,$416.94,3,No,Yes,No,Yes,Yes,No,No,No,No,Yes,No
+CUST-1632,51,Female,Indore,Tier 3,Website,Standard,51,9,"$2,013.24",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1633,33,Female,Hyderabad,Tier 1,Website,Gold,43,7,"$1,311.22",5,Yes,Yes,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1634,30,Male,Bengaluru,Tier 1,Mobile App,Platinum,101,10,"$2,800.07",1,No,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1635,23,Female,Chennai,Tier 1,Social Commerce,Standard,4,5,,3,No,No,No,No,No,Yes,No,No,Yes,Yes,No
+CUST-1636,18,Female,Chennai,Tier 1,Mobile App,Standard,19,6,$850.89,3,No,Yes,Yes,No,No,No,No,No,No,No,No
+CUST-1637,44,Female,Mumbai,Tier 1,Website,Platinum,13,23,"$2,904.09",3,No,Yes,No,No,No,No,No,No,No,No,Yes
+CUST-1638,35,Female,Kolkata,Tier 1,Mobile App,Standard,200,4,$110.08,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1639,20,Female,Hyderabad,Tier 1,Mobile App,Silver,23,11,$864.54,3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1640,20,Female,Delhi,Tier 1,Website,Standard,60,4,"$1,251.03",5,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1641,31,Male,Pune,Tier 2,Mobile App,Gold,52,18,"$5,157.32",2,No,Yes,No,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1642,53,Female,Chennai,Tier 1,Mobile App,Silver,11,17,"$1,898.67",4,Yes,No,No,Yes,No,No,No,No,No,No,Yes
+CUST-1643,32,Female,Lucknow,Tier 2,Mobile App,Gold,13,16,"$2,906.88",4,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,Yes
+CUST-1644,18,Male,Mumbai,Tier 1,Mobile App,Gold,15,38,"$1,698.54",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1645,32,Male,Delhi,Tier 1,In-Store,Standard,24,13,"$2,022.21",3,Yes,No,No,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1646,32,Male,Chennai,Tier 1,In-Store,Standard,13,11,"$1,657.98",5,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes
+CUST-1647,18,Female,Delhi,Tier 1,Mobile App,Gold,1,2,"$1,189.43",4,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1648,34,Female,Hyderabad,Tier 1,Mobile App,Standard,96,6,"$3,819.77",5,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1649,32,Female,Hyderabad,Tier 1,Mobile App,Gold,152,22,"$2,197.99",5,No,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1650,42,Female,Mumbai,Tier 1,Mobile App,Platinum,19,5,$777.41,4,No,No,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1651,55,Male,Kolkata,Tier 1,Website,Silver,19,11,"$2,728.01",3,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1652,47,Male,Kolkata,Tier 1,Website,Gold,1,1,"$1,158.66",4,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes,Yes
+CUST-1653,32,Male,Bengaluru,Tier 1,,Gold,52,5,$646.58,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1654,22,Male,Lucknow,Tier 2,Mobile App,Gold,79,1,"$1,328.11",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1655,63,Male,Pune,Tier 2,Mobile App,Standard,8,6,$829.83,3,No,No,No,Yes,No,No,No,Yes,Yes,Yes,No
+CUST-1656,35,Male,Hyderabad,Tier 1,In-Store,Standard,8,6,"$2,471.79",5,No,No,No,Yes,No,Yes,No,Yes,Yes,No,Yes
+CUST-1657,35,Female,Hyderabad,Tier 1,Social Commerce,Standard,71,10,"$1,612.21",3,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1658,34,Female,Bengaluru,Tier 1,Mobile App,Silver,44,1,$670.22,4,No,Yes,Yes,No,No,Yes,No,No,No,Yes,No
+CUST-1659,37,Non-Binary,Lucknow,Tier 2,Mobile App,Silver,3,9,"$1,245.57",5,No,No,No,No,No,No,No,Yes,Yes,Yes,Yes
+CUST-1660,33,Female,Hyderabad,Tier 1,In-Store,Gold,44,6,"$1,536.40",4,No,No,No,No,No,No,Yes,No,No,No,No
+CUST-1661,28,Female,Hyderabad,Tier 1,Social Commerce,Standard,17,2,$231.32,4,No,No,No,No,No,No,No,No,No,Yes,No
+CUST-1662,28,Male,Jaipur,Tier 2,Mobile App,Silver,21,16,"$4,955.45",4,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1663,34,Female,Delhi,Tier 1,Mobile App,Standard,67,11,"$1,639.22",2,Yes,No,No,Yes,No,No,No,Yes,Yes,No,No
+CUST-1664,29,Female,Pune,Tier 2,Mobile App,Gold,75,4,"$1,424.88",3,No,No,Yes,No,No,Yes,Yes,No,No,No,No
+CUST-1665,27,Male,Delhi,Tier 1,Website,Silver,24,10,"$2,682.02",4,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No
+CUST-1666,36,Male,Bengaluru,Tier 1,Mobile App,Standard,133,3,"$1,311.77",5,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1667,32,Female,Bengaluru,Tier 1,Mobile App,Standard,24,14,"$2,701.22",3,Yes,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1668,51,Male,Indore,Tier 3,Website,Gold,67,9,"$1,759.37",2,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No
+CUST-1669,18,Female,Jaipur,Tier 2,Mobile App,Silver,30,2,"$1,217.21",3,Yes,No,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1670,47,Female,Hyderabad,Tier 1,In-Store,Standard,103,13,$791.86,3,No,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes
+CUST-1671,48,Male,Hyderabad,Tier 1,Mobile App,Platinum,108,2,$587.35,4,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1672,18,Male,Kolkata,Tier 1,Mobile App,Silver,5,6,"$1,759.01",5,No,No,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1673,31,Male,Lucknow,Tier 2,Website,Platinum,125,15,"$1,241.58",2,No,Yes,No,No,No,No,Yes,Yes,No,Yes,Yes
+CUST-1674,30,Male,Kolkata,Tier 1,Mobile App,Standard,79,6,"$1,397.48",2,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No
+CUST-1675,19,Male,Bengaluru,Tier 1,Social Commerce,Silver,71,4,$879.32,2,No,No,No,No,No,No,No,No,Yes,Yes,No
+CUST-1676,26,Female,Delhi,Tier 1,Website,Gold,11,11,"$1,364.93",3,Yes,No,No,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1677,22,Male,Pune,Tier 2,Mobile App,Silver,74,11,$793.21,4,No,No,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1678,54,Female,Hyderabad,Tier 1,In-Store,Silver,86,3,"$1,311.59",3,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No
+CUST-1679,45,Male,Bengaluru,Tier 1,Mobile App,Standard,16,3,"$1,340.11",5,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1680,48,Female,Mumbai,Tier 1,Social Commerce,Standard,137,5,"$2,200.90",1,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1681,42,Male,Pune,Tier 2,Mobile App,Standard,3,8,"$1,464.87",4,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1682,22,Male,Mumbai,Tier 1,Website,Standard,8,7,"$1,994.35",5,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1683,29,Female,Hyderabad,Tier 1,Mobile App,Standard,35,13,"$3,773.73",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1684,40,Female,Indore,Tier 3,Website,Standard,39,4,"$1,275.82",4,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No
+CUST-1685,21,Male,Bengaluru,Tier 1,In-Store,Platinum,47,5,"$2,194.05",3,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No
+CUST-1686,42,Female,Delhi,Tier 1,In-Store,Standard,1,9,"$3,589.83",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1687,32,Male,Hyderabad,Tier 1,Mobile App,Silver,146,3,"$1,146.15",3,Yes,No,No,Yes,Yes,No,No,No,No,No,No
+CUST-1688,30,Female,Pune,Tier 2,Mobile App,Gold,3,5,"$1,156.58",5,No,No,Yes,No,No,No,No,No,No,No,Yes
+CUST-1689,42,Male,Kolkata,Tier 1,In-Store,Silver,7,6,"$1,671.41",4,No,No,Yes,No,No,No,No,No,Yes,Yes,Yes
+CUST-1690,39,Male,Indore,Tier 3,Social Commerce,Standard,1,24,"$3,740.76",5,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1691,31,Female,Mumbai,Tier 1,Mobile App,Silver,38,5,"$2,236.15",2,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Yes
+CUST-1692,,Female,Kolkata,Tier 1,Website,Silver,122,19,"$1,849.18",5,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1693,23,Male,Hyderabad,Tier 1,Mobile App,Gold,50,1,"$2,508.48",5,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes
+CUST-1694,41,Female,Jaipur,Tier 2,In-Store,Gold,78,14,"$2,651.29",4,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1695,41,Female,Delhi,Tier 1,Mobile App,Platinum,1,4,"$1,653.99",5,Yes,No,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1696,31,Male,Pune,Tier 2,Mobile App,Silver,36,16,"$1,519.06",4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1697,38,Female,Kolkata,Tier 1,In-Store,Standard,28,6,"$1,222.69",5,Yes,Yes,No,Yes,No,No,No,No,Yes,No,Yes
+CUST-1698,,Male,Bengaluru,Tier 1,Mobile App,Silver,32,13,"$2,360.67",3,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1699,45,Female,Mumbai,Tier 1,Website,Standard,4,8,"$1,609.84",4,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1700,32,Female,Jaipur,Tier 2,Website,Gold,52,9,"$4,601.05",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1701,29,Female,Mumbai,Tier 1,Mobile App,Standard,32,5,"$1,543.60",5,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes
+CUST-1702,46,Male,Delhi,Tier 1,Mobile App,Standard,66,9,"$2,021.22",5,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes
+CUST-1703,27,Male,Delhi,Tier 1,Website,Gold,30,6,"$1,676.18",5,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1704,,Male,Jaipur,Tier 2,Mobile App,Silver,8,4,"$2,070.87",2,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No
+CUST-1705,18,Male,Chennai,Tier 1,Website,Standard,48,9,"$1,211.66",1,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1706,41,Male,Pune,Tier 2,In-Store,Silver,9,6,"$1,242.27",3,No,No,No,No,No,No,No,No,Yes,Yes,No
+CUST-1707,20,Female,Delhi,Tier 1,In-Store,Gold,93,3,$987.46,2,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1708,54,Male,Chennai,Tier 1,Mobile App,Standard,43,4,"$1,497.42",5,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,Yes
+CUST-1709,18,Male,Kolkata,Tier 1,Mobile App,Gold,8,9,"$1,333.90",2,No,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1710,53,Female,Pune,Tier 2,Mobile App,Standard,148,2,$865.75,5,No,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1711,37,Male,Jaipur,Tier 2,Mobile App,Gold,33,16,"$7,350.87",4,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes
+CUST-1712,33,Female,Mumbai,Tier 1,Mobile App,Gold,4,6,"$1,432.76",1,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No
+CUST-1713,135,Male,Chennai,Tier 1,Website,Standard,45,8,"$1,393.10",3,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No
+CUST-1714,39,Female,Mumbai,Tier 1,Mobile App,Standard,14,7,$548.66,4,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes
+CUST-1715,34,Male,Kolkata,Tier 1,Mobile App,Standard,74,11,$572.33,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1716,47,Male,Delhi,Tier 1,Mobile App,Silver,77,20,"$3,414.84",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1717,36,Female,Delhi,Tier 1,Website,Silver,174,5,"$1,621.25",1,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No
+CUST-1718,36,Male,Bengaluru,Tier 1,Mobile App,Silver,32,11,"$2,338.75",4,No,Yes,No,No,No,No,No,Yes,No,No,Yes
+CUST-1719,31,Female,Chennai,Tier 1,Website,Standard,28,6,$678.44,4,No,No,No,No,No,Yes,No,Yes,No,Yes,Yes
+CUST-1720,34,Male,Bengaluru,Tier 1,Mobile App,Standard,64,6,"$1,145.01",4,No,No,No,No,No,No,No,Yes,Yes,No,Yes
+CUST-1721,38,Male,Hyderabad,Tier 1,In-Store,Standard,7,14,"$1,899.01",4,No,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes
+CUST-1722,18,Female,Bengaluru,Tier 1,In-Store,Standard,36,12,"$2,874.84",4,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1723,20,Male,Mumbai,Tier 1,Mobile App,Silver,36,4,"$1,213.82",2,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No
+CUST-1724,43,Female,Pune,Tier 2,Mobile App,Gold,5,2,,4,Yes,Yes,Yes,No,Yes,No,No,No,No,No,Yes
+CUST-1725,36,Female,Delhi,Tier 1,Mobile App,Silver,25,1,$639.09,4,No,No,Yes,No,Yes,Yes,No,No,No,No,Yes
+CUST-1726,32,Female,Bengaluru,Tier 1,Mobile App,Standard,87,11,,4,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1727,35,Female,Hyderabad,Tier 1,Website,Platinum,88,21,"$5,371.75",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1728,,Male,Bengaluru,Tier 1,In-Store,Silver,5,13,$916.76,5,No,Yes,No,Yes,Yes,No,No,No,No,No,No
+CUST-1729,29,Male,Mumbai,Tier 1,Website,Platinum,5,4,"$1,038.30",4,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No
+CUST-1730,26,Male,Bengaluru,Tier 1,In-Store,Silver,14,5,"$1,315.15",5,No,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1731,37,Female,Lucknow,Tier 2,Mobile App,Standard,94,7,$875.73,5,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1732,24,Non-Binary,Chennai,Tier 1,,Standard,7,2,"$1,065.61",5,No,No,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1733,39,Male,Chennai,Tier 1,In-Store,Silver,58,5,"$1,114.70",4,Yes,No,No,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1734,18,Female,Chennai,Tier 1,Mobile App,Standard,5,7,"$1,140.82",5,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes
+CUST-1735,46,Male,Delhi,Tier 1,Website,Standard,44,3,$503.83,3,No,No,No,No,Yes,No,No,No,Yes,No,No
+CUST-1736,40,Female,Bengaluru,Tier 1,Mobile App,Silver,20,3,"$1,200.21",4,Yes,Yes,No,Yes,No,No,No,No,No,Yes,Yes
+CUST-1737,37,Male,Hyderabad,Tier 1,Mobile App,Silver,70,1,$137.98,5,No,No,No,No,No,No,No,No,No,No,No
+CUST-1738,45,Non-Binary,Mumbai,Tier 1,Social Commerce,Silver,12,6,$817.83,3,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CUST-1739,53,Female,Delhi,Tier 1,Mobile App,Standard,46,4,"$2,425.64",2,No,No,No,No,No,Yes,No,Yes,No,Yes,No
+CUST-1740,46,Male,Delhi,Tier 1,Social Commerce,Standard,13,2,$194.20,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1741,18,Male,Bengaluru,Tier 1,Social Commerce,Silver,57,12,"$1,465.17",3,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1742,20,Male,Indore,Tier 3,In-Store,Platinum,94,1,$986.83,1,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No
+CUST-1743,28,Male,Mumbai,Tier 1,Website,Silver,7,5,$495.70,5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1744,35,Male,Kolkata,Tier 1,Website,Platinum,91,14,"$2,510.17",2,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1745,40,Female,Delhi,Tier 1,In-Store,Gold,41,16,"$2,521.93",4,No,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes
+CUST-1746,27,Female,Indore,Tier 3,Mobile App,Silver,7,10,"$1,847.55",5,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1747,37,Female,Mumbai,Tier 1,Website,Standard,26,3,"$1,547.75",4,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,No
+CUST-1748,26,Male,Bengaluru,Tier 1,Website,Silver,8,2,$912.58,5,No,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1749,28,Female,Hyderabad,Tier 1,Mobile App,Silver,55,7,"$2,290.19",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1750,19,Female,Hyderabad,Tier 1,Website,Silver,65,2,"$1,185.50",4,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1751,24,Male,Bengaluru,Tier 1,Mobile App,Silver,6,5,"$1,322.44",4,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1752,20,Female,Bengaluru,Tier 1,Website,Silver,32,4,$434.24,4,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No
+CUST-1753,24,Female,Bengaluru,Tier 1,In-Store,Standard,76,5,,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1754,46,Male,Delhi,Tier 1,Mobile App,Silver,124,8,$971.62,5,No,No,No,No,No,Yes,No,Yes,Yes,No,No
+CUST-1755,24,Male,Delhi,Tier 1,Social Commerce,Standard,33,7,"$1,795.64",3,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No
+CUST-1756,63,Female,Kolkata,Tier 1,Website,Gold,136,1,$457.51,5,No,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1757,40,Male,Delhi,Tier 1,In-Store,Standard,35,26,"$3,157.96",3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1758,37,Female,Delhi,Tier 1,Website,Standard,23,11,"$1,761.68",4,Yes,No,Yes,No,No,No,No,Yes,No,Yes,Yes
+CUST-1759,25,Female,Chennai,Tier 1,In-Store,Standard,85,7,"$1,665.38",3,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No
+CUST-1760,42,Female,Indore,Tier 3,Mobile App,Silver,31,10,"$4,097.46",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1761,28,Male,Chennai,Tier 1,In-Store,Standard,29,17,"$2,578.01",5,No,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1762,36,Male,Mumbai,Tier 1,Mobile App,Standard,31,5,"$1,227.62",4,Yes,Yes,No,No,No,No,No,No,No,Yes,No
+CUST-1763,63,Female,Mumbai,Tier 1,In-Store,Silver,85,5,"$1,108.81",3,No,No,No,Yes,No,Yes,No,No,No,No,No
+CUST-1764,33,Female,Lucknow,Tier 2,Social Commerce,Standard,81,7,"$2,490.51",5,Yes,No,Yes,No,No,Yes,Yes,No,No,No,Yes
+CUST-1765,47,Male,Delhi,Tier 1,Mobile App,Platinum,24,5,"$1,353.52",5,Yes,No,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1766,27,Female,Mumbai,Tier 1,Mobile App,Platinum,19,20,"$3,351.07",5,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes
+CUST-1767,34,Female,Chennai,Tier 1,In-Store,Silver,31,5,$615.31,5,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes
+CUST-1768,54,Male,Chennai,Tier 1,Mobile App,Standard,39,7,$686.66,5,No,No,Yes,Yes,No,Yes,No,No,No,No,Yes
+CUST-1769,28,Male,Chennai,Tier 1,In-Store,Gold,13,5,$601.36,5,No,Yes,No,No,Yes,Yes,No,No,No,Yes,Yes
+CUST-1770,54,Female,Delhi,Tier 1,Mobile App,Standard,72,8,"$1,378.40",5,Yes,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1771,42,Male,Mumbai,Tier 1,Mobile App,Silver,30,13,,4,No,No,No,Yes,No,No,No,Yes,No,No,Yes
+CUST-1772,28,Male,Indore,Tier 3,Social Commerce,Standard,19,5,$252.08,5,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1773,41,Male,Delhi,Tier 1,Website,Platinum,6,5,"$1,107.79",4,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes
+CUST-1774,45,Male,Chennai,Tier 1,In-Store,Standard,13,5,"$2,447.07",4,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1775,41,Female,Hyderabad,Tier 1,Mobile App,Silver,135,4,"$1,094.98",4,Yes,Yes,No,No,No,Yes,No,No,No,No,No
+CUST-1776,18,Female,Chennai,Tier 1,Website,Gold,17,15,"$5,295.19",2,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No
+CUST-1777,27,Male,Delhi,Tier 1,Website,Silver,9,7,"$2,268.56",3,No,No,No,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1778,,Female,Delhi,Tier 1,Website,Standard,28,6,"$2,190.20",4,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes
+CUST-1779,34,Female,Chennai,Tier 1,Website,Platinum,17,11,,3,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1780,41,Female,Jaipur,Tier 2,Website,Silver,2,8,"$1,468.89",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1781,36,Male,Lucknow,Tier 2,Website,Silver,18,15,"$2,971.43",4,Yes,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1782,20,Male,Mumbai,Tier 1,Mobile App,Standard,36,5,"$1,344.42",3,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1783,39,Non-Binary,Mumbai,Tier 1,In-Store,Silver,37,13,"$1,145.47",3,No,Yes,Yes,No,Yes,No,No,No,No,No,No
+CUST-1784,41,Female,Lucknow,Tier 2,Mobile App,Standard,20,2,$903.65,3,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No
+CUST-1785,41,Male,Hyderabad,Tier 1,,Standard,27,12,"$1,038.19",4,No,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1786,46,Male,Jaipur,Tier 2,Mobile App,Standard,152,9,"$2,362.33",3,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1787,44,Male,Delhi,Tier 1,Website,Gold,22,2,"$1,786.37",3,Yes,No,No,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1788,40,Female,Chennai,Tier 1,In-Store,Standard,14,15,"$2,224.98",5,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1789,34,Female,Hyderabad,Tier 1,Mobile App,Standard,13,7,"$1,292.66",2,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No
+CUST-1790,18,Female,Hyderabad,Tier 1,Mobile App,Silver,28,16,"$3,066.62",4,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No
+CUST-1791,39,Male,Bengaluru,Tier 1,Mobile App,Gold,65,4,"$1,323.19",5,Yes,Yes,No,No,No,Yes,No,Yes,Yes,No,Yes
+CUST-1792,37,Female,Mumbai,Tier 1,Website,Standard,11,7,"$1,330.02",3,Yes,Yes,No,No,No,No,No,No,No,Yes,Yes
+CUST-1793,37,Female,Chennai,Tier 1,In-Store,Silver,56,4,$918.86,4,Yes,Yes,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1794,20,Male,Delhi,Tier 1,Mobile App,Standard,1,1,$778.82,3,No,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes
+CUST-1795,23,Female,Bengaluru,Tier 1,In-Store,Standard,25,3,"$1,852.95",3,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1796,46,Female,Lucknow,Tier 2,Mobile App,Standard,68,8,"$2,186.08",3,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1797,34,Male,Bengaluru,Tier 1,Website,Gold,19,6,$484.00,3,No,Yes,No,No,No,No,No,Yes,No,Yes,No
+CUST-1798,42,Female,Pune,Tier 2,Social Commerce,Standard,38,10,"$1,380.25",2,No,No,No,No,No,No,Yes,No,No,No,No
+CUST-1799,35,Male,Delhi,Tier 1,Mobile App,Standard,11,13,"$2,373.97",2,Yes,No,No,No,No,No,Yes,Yes,Yes,Yes,No
+CUST-1800,35,Female,Chennai,Tier 1,Website,Standard,61,4,$997.79,3,No,Yes,No,No,No,No,Yes,No,No,No,Yes
+CUST-1801,45,Female,Indore,Tier 3,Mobile App,Gold,3,2,"$1,597.19",5,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes
+CUST-1802,29,Female,Mumbai,Tier 1,,Standard,87,12,,4,Yes,No,No,No,No,No,No,No,No,No,No
+CUST-1803,36,Female,Mumbai,Tier 1,Mobile App,Standard,10,2,$677.70,5,No,No,No,No,No,No,Yes,No,No,No,Yes
+CUST-1804,29,Male,Bengaluru,Tier 1,Mobile App,Standard,94,8,"$1,245.74",3,No,No,No,No,Yes,Yes,No,No,Yes,No,No
+CUST-1805,30,Female,Mumbai,Tier 1,Website,Standard,20,6,$386.82,2,No,Yes,No,No,No,No,No,Yes,No,No,No
+CUST-1806,31,Female,Hyderabad,Tier 1,Website,Silver,58,2,,4,No,No,No,Yes,Yes,Yes,No,No,No,No,No
+CUST-1807,37,Male,Lucknow,Tier 2,Website,Silver,18,12,"$1,188.48",4,No,Yes,Yes,No,No,Yes,No,No,No,Yes,No
+CUST-1808,29,Female,Bengaluru,Tier 1,Mobile App,Standard,107,4,"$1,091.79",4,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1809,,Female,Delhi,Tier 1,Mobile App,Standard,7,22,"$1,233.35",4,No,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes
+CUST-1810,25,Male,Bengaluru,Tier 1,Website,Standard,9,2,$391.55,3,No,No,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1811,32,Female,Hyderabad,Tier 1,Social Commerce,Standard,31,18,"$3,010.12",5,No,No,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1812,30,Female,Mumbai,Tier 1,Mobile App,Standard,4,4,"$1,590.68",5,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No
+CUST-1813,50,Male,Chennai,Tier 1,In-Store,Gold,10,6,"$1,996.59",5,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1814,37,Non-Binary,Chennai,Tier 1,Website,Platinum,130,11,$450.02,5,No,No,No,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1815,46,Male,Chennai,Tier 1,Website,Platinum,169,8,"$3,086.14",3,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No
+CUST-1816,18,Male,Delhi,Tier 1,Website,Gold,22,21,"$1,928.78",3,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes
+CUST-1817,37,Male,Hyderabad,Tier 1,Mobile App,Silver,116,10,$240.79,4,No,No,No,No,No,No,No,No,No,No,No
+CUST-1818,,Female,Mumbai,Tier 1,Mobile App,Silver,36,13,"$1,349.44",3,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No
+CUST-1819,35,Female,Delhi,Tier 1,Website,Standard,15,6,$228.59,2,No,No,No,No,Yes,No,No,No,No,Yes,No
+CUST-1820,46,Male,Jaipur,Tier 2,Mobile App,Silver,55,10,"$1,198.64",5,No,No,No,Yes,No,Yes,No,No,No,No,No
+CUST-1821,29,Male,Hyderabad,Tier 1,Social Commerce,Silver,49,8,"$1,505.19",2,Yes,Yes,No,No,No,Yes,No,No,Yes,No,No
+CUST-1822,50,Female,Mumbai,Tier 1,Mobile App,Silver,204,3,$948.57,2,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No
+CUST-1823,60,Male,Delhi,Tier 1,Mobile App,Gold,14,2,"$1,540.85",5,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes
+CUST-1824,31,Female,Delhi,Tier 1,In-Store,Standard,51,6,"$1,689.52",3,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes
+CUST-1825,30,Female,Delhi,Tier 1,Mobile App,Standard,3,3,"$1,043.37",4,No,No,No,No,No,No,Yes,No,No,Yes,No
+CUST-1826,50,Female,Delhi,Tier 1,Website,Platinum,6,11,"$4,833.24",3,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1827,52,Female,Mumbai,Tier 1,Website,Standard,1,10,"$1,540.90",4,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes,Yes
+CUST-1828,29,Male,Bengaluru,Tier 1,Social Commerce,Silver,339,28,"$6,593.09",3,No,No,No,No,No,Yes,Yes,No,Yes,Yes,No
+CUST-1829,30,Non-Binary,Hyderabad,Tier 1,In-Store,Platinum,73,8,"$3,868.40",4,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes
+CUST-1830,31,Female,Chennai,Tier 1,Website,Silver,70,3,$753.75,2,No,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1831,20,Female,Chennai,Tier 1,Website,Silver,33,21,"$87,900.00",4,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1832,24,Male,Mumbai,Tier 1,Social Commerce,Standard,17,9,$486.16,5,No,No,No,No,No,No,No,Yes,No,No,Yes
+CUST-1833,23,Female,Lucknow,Tier 2,Mobile App,Standard,8,6,"$1,337.84",3,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No
+CUST-1834,26,Male,Pune,Tier 2,Mobile App,Gold,16,23,"$1,401.39",3,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes
+CUST-1835,,Male,Pune,Tier 2,Mobile App,Silver,22,5,$592.49,4,No,No,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1836,37,Male,Pune,Tier 2,Mobile App,Silver,64,7,"$2,408.99",3,Yes,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CUST-1837,52,Female,Lucknow,Tier 2,Website,Standard,35,4,"$1,166.21",1,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1838,24,Female,Kolkata,Tier 1,Website,Standard,4,15,"$1,695.09",3,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1839,45,Female,Delhi,Tier 1,Website,Platinum,1,5,$425.13,4,No,No,No,No,No,Yes,No,No,No,No,Yes
+CUST-1840,32,Female,Chennai,Tier 1,Mobile App,Standard,5,4,"$1,920.18",4,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No
+CUST-1841,34,Male,Hyderabad,Tier 1,In-Store,Silver,24,3,"$1,743.98",3,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No
+CUST-1842,42,Female,Hyderabad,Tier 1,Mobile App,Standard,122,3,"$1,433.35",5,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1843,22,Male,Kolkata,Tier 1,Website,Silver,46,11,"$2,167.46",3,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1844,39,Female,Mumbai,Tier 1,Website,Platinum,73,6,"$2,684.36",5,Yes,Yes,Yes,No,Yes,No,No,No,No,No,Yes
+CUST-1845,36,Female,Bengaluru,Tier 1,Mobile App,Silver,29,5,"$1,039.91",4,No,No,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1846,40,Female,Lucknow,Tier 2,Mobile App,Standard,21,11,"$1,520.90",3,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No
+CUST-1847,38,Female,Chennai,Tier 1,Mobile App,Silver,6,2,"$1,330.70",5,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No
+CUST-1848,62,Male,Kolkata,Tier 1,In-Store,Gold,94,20,"$1,830.07",4,No,No,No,No,No,Yes,No,Yes,No,Yes,Yes
+CUST-1849,27,Male,Delhi,Tier 1,Social Commerce,Standard,69,8,"$2,330.77",4,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1850,29,Female,Bengaluru,Tier 1,Website,Gold,9,3,"$1,391.68",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1851,28,Male,Jaipur,Tier 2,Mobile App,Silver,33,11,"$3,017.04",5,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1852,28,Male,Chennai,Tier 1,Mobile App,Gold,31,5,"$1,067.60",4,Yes,Yes,No,Yes,No,No,No,No,No,Yes,Yes
+CUST-1853,27,Female,Pune,Tier 2,In-Store,Silver,45,9,$850.18,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1854,48,Female,Bengaluru,Tier 1,In-Store,Standard,132,11,"$2,774.45",3,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No
+CUST-1855,50,Male,Chennai,Tier 1,Mobile App,Standard,40,11,"$3,487.30",4,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No
+CUST-1856,28,Male,Delhi,Tier 1,Mobile App,Standard,35,14,"$3,993.34",4,Yes,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1857,25,Female,Hyderabad,Tier 1,In-Store,Gold,3,8,"$1,405.11",4,No,No,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1858,40,Female,Bengaluru,Tier 1,Mobile App,Gold,3,7,"$2,318.10",4,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes
+CUST-1859,28,Male,Bengaluru,Tier 1,Mobile App,Silver,10,11,$965.91,5,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CUST-1860,41,Male,Chennai,Tier 1,Mobile App,Standard,2,5,"$1,840.96",4,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1861,37,Male,Lucknow,Tier 2,Website,Standard,62,3,$592.93,3,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1862,18,Male,Mumbai,Tier 1,In-Store,Gold,58,2,"$1,606.20",3,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No
+CUST-1863,52,Male,Pune,Tier 2,Social Commerce,Silver,7,17,"$2,240.70",2,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+CUST-1864,54,Female,Delhi,Tier 1,Website,Standard,82,16,"$2,920.92",3,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No
+CUST-1865,28,Female,Bengaluru,Tier 1,Website,Silver,8,10,"$1,595.03",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+CUST-1866,30,Female,Mumbai,Tier 1,Mobile App,Standard,17,5,"$1,224.11",4,Yes,No,No,Yes,No,No,No,Yes,Yes,No,Yes
+CUST-1867,38,Male,Delhi,Tier 1,Website,Standard,13,21,"$2,137.78",3,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No
+CUST-1868,38,Female,Kolkata,Tier 1,Mobile App,Silver,21,11,"$1,735.30",4,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1869,42,Male,Mumbai,Tier 1,Website,Standard,14,5,$601.77,5,No,No,Yes,Yes,No,No,No,Yes,No,Yes,Yes
+CUST-1870,57,Non-Binary,Kolkata,Tier 1,Mobile App,Platinum,31,9,$506.74,4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1871,33,Female,Lucknow,Tier 2,Mobile App,Standard,24,9,,5,Yes,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1872,26,Male,Mumbai,Tier 1,Mobile App,Standard,194,6,"$1,307.58",3,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No
+CUST-1873,19,Female,Hyderabad,Tier 1,Mobile App,Standard,3,13,"$2,720.14",3,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No
+CUST-1874,26,Male,Bengaluru,Tier 1,Mobile App,Gold,7,6,$622.65,5,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1875,34,Female,Chennai,Tier 1,Mobile App,Standard,3,3,"$1,351.87",4,No,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1876,54,Male,Delhi,Tier 1,Social Commerce,Silver,45,5,$853.96,2,No,No,No,No,No,No,No,Yes,Yes,Yes,No
+CUST-1877,29,Male,Mumbai,Tier 1,Website,Standard,3,5,"$1,677.45",3,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1878,37,Female,Delhi,Tier 1,Website,Standard,82,23,"$1,445.85",3,Yes,Yes,No,No,No,No,No,No,No,No,No
+CUST-1879,34,Male,Mumbai,Tier 1,In-Store,Standard,33,7,"$1,415.18",3,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No
+CUST-1880,48,Female,Delhi,Tier 1,Social Commerce,Gold,34,3,"$1,267.32",3,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1881,62,Male,Chennai,Tier 1,,Gold,38,1,$174.97,2,No,No,No,No,No,No,No,Yes,No,Yes,No
+CUST-1882,29,Female,Jaipur,Tier 2,In-Store,Standard,9,8,"$1,100.56",3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1883,29,Female,Pune,Tier 2,Mobile App,Silver,10,9,"$1,871.22",5,No,No,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1884,46,Female,Hyderabad,Tier 1,Mobile App,Platinum,18,1,$370.37,5,No,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1885,42,Male,Mumbai,Tier 1,Mobile App,Standard,41,7,$325.03,3,No,No,No,No,No,No,No,Yes,No,No,No
+CUST-1886,55,Male,Delhi,Tier 1,Website,Gold,11,4,"$1,899.57",3,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No
+CUST-1887,41,Male,Delhi,Tier 1,Website,Standard,6,3,$835.89,4,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes
+CUST-1888,31,Male,Delhi,Tier 1,Mobile App,Platinum,158,4,"$1,620.20",3,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No
+CUST-1889,41,Female,Kolkata,Tier 1,Mobile App,Gold,2,2,$148.98,4,No,No,No,No,No,No,No,No,No,Yes,Yes
+CUST-1890,,Female,Kolkata,Tier 1,Website,Platinum,74,3,"$1,267.26",2,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No
+CUST-1891,44,Female,Bengaluru,Tier 1,Mobile App,Silver,70,10,"$1,278.27",4,No,Yes,No,No,No,No,No,No,No,No,Yes
+CUST-1892,40,Female,Bengaluru,Tier 1,Website,Standard,16,5,"$1,337.40",3,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No
+CUST-1893,46,Female,Pune,Tier 2,Website,Platinum,7,5,"$1,315.49",5,No,No,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CUST-1894,47,Female,Pune,Tier 2,,Standard,8,10,"$3,089.22",5,Yes,No,Yes,Yes,No,No,No,Yes,No,Yes,Yes
+CUST-1895,50,Male,Delhi,Tier 1,In-Store,Standard,54,8,"$1,520.37",4,Yes,Yes,No,Yes,No,No,Yes,No,No,No,Yes
+CUST-1896,42,Female,Lucknow,Tier 2,In-Store,Silver,47,12,"$1,208.88",2,No,No,No,No,No,Yes,No,Yes,No,Yes,No
+CUST-1897,33,Female,Lucknow,Tier 2,Website,Gold,69,18,"$2,264.21",4,Yes,Yes,No,No,No,No,No,No,No,No,No
+CUST-1898,36,Female,Bengaluru,Tier 1,In-Store,Platinum,125,13,"$2,604.98",4,Yes,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CUST-1899,48,Male,Bengaluru,Tier 1,Website,Standard,53,4,"$1,896.49",4,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No
+CUST-1900,26,Male,Kolkata,Tier 1,Mobile App,Gold,8,4,,3,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No
+CUST-1901,39,Male,Lucknow,Tier 2,Mobile App,Gold,13,16,"$1,590.59",5,Yes,Yes,No,No,Yes,Yes,No,No,No,No,Yes
+CUST-1902,30,Female,Jaipur,Tier 2,Mobile App,Standard,84,5,"$2,164.81",3,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No
+CUST-1903,35,Female,Mumbai,Tier 1,Website,Standard,11,2,$403.07,4,No,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1904,49,Male,Bengaluru,Tier 1,Website,Standard,4,14,"$1,451.05",5,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CUST-1905,37,Non-Binary,Kolkata,Tier 1,In-Store,Standard,55,5,"$2,106.45",4,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No
+CUST-1906,,Male,Kolkata,Tier 1,Mobile App,Platinum,24,3,$917.77,3,No,No,No,No,No,No,Yes,Yes,Yes,No,No
+CUST-1907,20,Male,Delhi,Tier 1,Mobile App,Silver,114,4,,2,Yes,Yes,No,No,No,Yes,No,Yes,No,No,No
+CUST-1908,43,Male,Jaipur,Tier 2,Social Commerce,Silver,48,7,"$1,619.78",3,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes
+CUST-1909,42,Female,Chennai,Tier 1,Mobile App,Platinum,5,11,"$3,507.86",3,Yes,No,No,No,No,Yes,No,No,No,No,No
+CUST-1910,58,Female,Pune,Tier 2,Website,Standard,133,14,"$8,215.06",3,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No
+CUST-1911,31,Male,Jaipur,Tier 2,Website,Gold,14,2,$787.43,3,No,No,No,No,No,Yes,Yes,No,No,No,Yes
+CUST-1912,37,Female,Hyderabad,Tier 1,Website,Standard,19,2,"$1,409.96",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1913,37,Male,Bengaluru,Tier 1,Mobile App,Gold,24,4,$355.10,5,No,No,No,No,No,Yes,No,No,No,Yes,Yes
+CUST-1914,52,Female,Chennai,Tier 1,Mobile App,Standard,3,10,$842.92,4,No,No,No,No,No,No,No,No,Yes,No,Yes
+CUST-1915,33,Female,Delhi,Tier 1,Mobile App,Platinum,31,2,"$1,224.58",5,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes
+CUST-1916,38,Female,Chennai,Tier 1,Website,Standard,6,8,"$1,731.42",5,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Yes
+CUST-1917,41,Male,Delhi,Tier 1,Website,Standard,24,11,"$5,685.38",3,No,Yes,Yes,Yes,No,No,No,No,No,No,Yes
+CUST-1918,37,Female,Hyderabad,Tier 1,Mobile App,Gold,20,12,"$1,677.20",5,No,No,Yes,Yes,No,No,No,No,No,Yes,Yes
+CUST-1919,30,Female,Delhi,Tier 1,Website,Standard,67,2,$243.77,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1920,37,Male,Mumbai,Tier 1,In-Store,Silver,74,3,$858.42,3,No,No,No,No,No,No,Yes,Yes,No,Yes,No
+CUST-1921,46,Female,Delhi,Tier 1,Mobile App,Standard,8,6,"$1,253.16",4,Yes,No,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1922,23,Male,Mumbai,Tier 1,Website,Gold,21,9,"$2,579.55",5,No,Yes,No,No,No,No,Yes,Yes,Yes,No,Yes
+CUST-1923,36,Female,Hyderabad,Tier 1,Website,Standard,22,2,$266.59,3,No,No,No,Yes,Yes,No,No,No,No,No,Yes
+CUST-1924,27,Male,Hyderabad,Tier 1,Mobile App,Standard,8,21,"$5,481.32",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1925,48,Female,Kolkata,Tier 1,Mobile App,Standard,73,7,$629.94,5,No,Yes,No,No,No,Yes,No,Yes,No,No,Yes
+CUST-1926,18,Female,Delhi,Tier 1,Website,Silver,56,7,"$1,316.58",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1927,28,Male,Mumbai,Tier 1,In-Store,Standard,10,3,"$1,216.85",4,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes
+CUST-1928,39,Male,Mumbai,Tier 1,In-Store,Standard,21,5,"$1,038.23",5,No,No,No,No,No,No,Yes,No,Yes,Yes,Yes
+CUST-1929,52,Male,Delhi,Tier 1,Website,Standard,6,3,$979.21,3,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes
+CUST-1930,34,Male,Jaipur,Tier 2,In-Store,Standard,45,19,"$1,188.75",3,No,No,Yes,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1931,28,Male,Delhi,Tier 1,,Silver,6,8,"$2,500.38",4,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes
+CUST-1932,55,Female,Bengaluru,Tier 1,Website,Gold,192,9,"$1,133.95",2,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No
+CUST-1933,19,Male,Mumbai,Tier 1,Website,Standard,69,6,"$1,353.52",3,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No
+CUST-1934,18,Male,Delhi,Tier 1,Mobile App,Silver,23,10,$764.54,5,No,Yes,No,No,No,Yes,No,No,No,No,Yes
+CUST-1935,39,Female,Kolkata,Tier 1,In-Store,Silver,39,2,$769.98,3,No,Yes,Yes,No,No,No,No,No,Yes,No,No
+CUST-1936,29,Male,Chennai,Tier 1,Website,Standard,110,8,$795.40,2,No,Yes,No,No,No,No,Yes,No,No,No,No
+CUST-1937,23,Female,Delhi,Tier 1,Mobile App,Silver,37,11,"$1,948.38",4,No,Yes,Yes,No,No,No,No,No,Yes,Yes,No
+CUST-1938,42,Female,Mumbai,Tier 1,Social Commerce,Standard,9,4,"$1,121.60",5,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1939,37,Female,Bengaluru,Tier 1,Mobile App,Silver,22,11,"$1,343.88",3,No,No,No,No,No,No,No,No,Yes,No,No
+CUST-1940,28,Female,Delhi,Tier 1,Mobile App,Standard,84,12,"$3,433.20",2,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1941,20,Female,Delhi,Tier 1,Mobile App,Silver,47,1,$233.16,2,No,No,No,No,No,Yes,No,No,No,No,No
+CUST-1942,44,Male,Lucknow,Tier 2,In-Store,Silver,48,2,"$1,120.48",1,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No
+CUST-1943,42,Male,Chennai,Tier 1,In-Store,Standard,91,4,"$1,818.42",2,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No
+CUST-1944,33,Male,Kolkata,Tier 1,Mobile App,Standard,101,10,"$1,701.52",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No
+CUST-1945,55,Female,Bengaluru,Tier 1,Website,Platinum,114,9,"$1,018.49",4,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1946,23,Male,Bengaluru,Tier 1,Mobile App,Standard,5,4,$170.56,2,No,No,No,No,No,No,No,No,No,No,No
+CUST-1947,18,Female,Kolkata,Tier 1,In-Store,Silver,36,2,"$1,094.36",4,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1948,27,Non-Binary,Hyderabad,Tier 1,Website,Gold,61,1,"$1,031.27",5,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1949,34,Female,Hyderabad,Tier 1,Mobile App,Silver,64,5,"$1,440.91",3,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No
+CUST-1950,37,Female,Delhi,Tier 1,Social Commerce,Silver,42,7,$183.11,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1951,32,Male,Kolkata,Tier 1,Mobile App,Gold,9,5,"$1,591.55",4,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,Yes
+CUST-1952,38,Female,Bengaluru,Tier 1,Mobile App,Gold,72,5,"$1,258.62",4,No,No,No,No,No,Yes,Yes,Yes,No,No,Yes
+CUST-1953,21,Female,Jaipur,Tier 2,Website,Silver,58,11,"$2,797.24",1,No,Yes,No,No,No,No,No,Yes,No,Yes,No
+CUST-1954,50,Male,Chennai,Tier 1,Social Commerce,Silver,5,7,"$4,072.80",4,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes
+CUST-1955,34,Male,Kolkata,Tier 1,Mobile App,Standard,29,4,"$1,635.42",3,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1956,47,Female,Mumbai,Tier 1,Mobile App,Platinum,9,9,"$1,293.20",4,No,Yes,No,No,No,No,Yes,No,No,No,Yes
+CUST-1957,38,Female,Chennai,Tier 1,Mobile App,Silver,19,9,"$2,173.33",4,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CUST-1958,40,Female,Mumbai,Tier 1,Website,Standard,1,7,"$1,317.17",3,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No
+CUST-1959,41,Female,Bengaluru,Tier 1,Mobile App,Gold,24,5,"$2,752.52",4,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Yes
+CUST-1960,39,Female,Mumbai,Tier 1,Website,Silver,36,3,$280.07,3,No,No,No,Yes,No,No,No,Yes,No,No,No
+CUST-1961,42,Female,Hyderabad,Tier 1,Social Commerce,Standard,44,2,$419.93,3,No,No,No,No,No,No,No,Yes,No,No,No
+CUST-1962,49,Male,Delhi,Tier 1,Website,Silver,50,22,"$1,574.25",4,No,No,No,No,No,No,No,Yes,No,No,Yes
+CUST-1963,37,Male,Bengaluru,Tier 1,Mobile App,Standard,82,9,"$1,055.25",3,No,No,No,No,No,No,No,No,No,No,Yes
+CUST-1964,42,Male,Jaipur,Tier 2,Mobile App,Gold,11,5,"$1,717.15",4,No,Yes,Yes,No,No,No,No,No,Yes,Yes,Yes
+CUST-1965,34,Female,Delhi,Tier 1,Mobile App,Standard,6,15,"$1,682.61",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+CUST-1966,50,Female,Kolkata,Tier 1,In-Store,Gold,86,10,"$2,002.12",2,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No
+CUST-1967,27,Female,Bengaluru,Tier 1,Mobile App,Silver,8,7,"$2,486.36",5,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes
+CUST-1968,54,Male,Mumbai,Tier 1,Mobile App,Standard,166,2,$102.38,1,No,No,No,No,No,No,No,No,No,No,No
+CUST-1969,34,Female,Pune,Tier 2,Website,Platinum,84,7,"$1,392.82",4,No,Yes,Yes,No,No,No,Yes,No,Yes,No,Yes
+CUST-1970,19,Female,Mumbai,Tier 1,,Silver,32,20,"$3,847.02",4,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes
+CUST-1971,36,Female,Kolkata,Tier 1,Website,Standard,180,9,,5,Yes,No,No,Yes,Yes,No,No,No,No,No,No
+CUST-1972,27,Female,Kolkata,Tier 1,Mobile App,Silver,5,3,"$1,324.80",3,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1973,44,Male,Chennai,Tier 1,In-Store,Gold,17,11,"$1,918.43",4,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes
+CUST-1974,27,Female,Hyderabad,Tier 1,Social Commerce,Standard,46,6,$301.78,5,No,Yes,No,Yes,No,No,No,No,No,Yes,Yes
+CUST-1975,30,Male,Delhi,Tier 1,Website,Standard,20,1,$558.18,3,No,No,Yes,Yes,No,Yes,No,No,No,No,No
+CUST-1976,18,Male,Mumbai,Tier 1,Social Commerce,Standard,119,7,"$2,727.15",2,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No
+CUST-1977,30,Female,Hyderabad,Tier 1,Mobile App,Standard,4,16,"$1,079.76",3,No,No,No,No,No,Yes,No,No,Yes,No,No
+CUST-1978,18,Female,Kolkata,Tier 1,Website,Gold,36,6,"$2,069.40",1,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+CUST-1979,18,Female,Pune,Tier 2,Website,Silver,41,7,"$1,563.17",4,No,No,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes
+CUST-1980,43,Female,Pune,Tier 2,Website,Standard,48,8,"$4,065.78",2,No,No,Yes,No,No,No,No,No,No,No,No
+CUST-1981,43,Female,Pune,Tier 2,Mobile App,Standard,14,8,"$3,032.04",3,Yes,No,No,No,No,Yes,Yes,No,Yes,No,No
+CUST-1982,39,Female,Kolkata,Tier 1,Mobile App,Standard,21,4,$277.28,3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1983,24,Female,Bengaluru,Tier 1,Mobile App,Platinum,84,5,$722.41,4,No,Yes,No,No,No,No,No,No,No,No,Yes
+CUST-1984,34,Male,Pune,Tier 2,Mobile App,Standard,10,11,"$3,202.93",4,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CUST-1985,34,Male,Bengaluru,Tier 1,,Platinum,79,1,"$1,067.84",3,No,No,No,No,No,Yes,Yes,Yes,Yes,No,No
+CUST-1986,22,Male,Delhi,Tier 1,In-Store,Silver,38,16,"$2,989.86",5,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes
+CUST-1987,51,Male,Jaipur,Tier 2,Mobile App,Standard,65,2,$897.52,3,Yes,No,No,Yes,Yes,No,No,No,No,Yes,No
+CUST-1988,44,Male,Jaipur,Tier 2,Mobile App,Gold,57,17,"$3,085.63",3,No,No,No,No,No,No,No,No,No,No,No
+CUST-1989,32,Male,Bengaluru,Tier 1,Website,Silver,11,8,"$1,997.24",2,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No
+CUST-1990,35,Male,Mumbai,Tier 1,Website,Silver,38,11,"$2,056.25",5,No,No,No,No,No,Yes,Yes,No,Yes,Yes,Yes
+CUST-1991,37,Non-Binary,Bengaluru,Tier 1,In-Store,Platinum,92,8,"$1,559.46",3,No,No,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes
+CUST-1992,18,Male,Pune,Tier 2,Website,Standard,26,14,"$3,911.98",5,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes
+CUST-1993,32,Female,Jaipur,Tier 2,Mobile App,Standard,153,9,"$1,465.72",4,No,No,Yes,No,No,No,Yes,No,No,No,No
+CUST-1994,27,Male,Delhi,Tier 1,In-Store,Silver,28,3,"$2,019.55",3,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No
+CUST-1995,23,Female,Mumbai,Tier 1,Website,Standard,7,11,"$2,985.65",3,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No
+CUST-1996,31,Male,Jaipur,Tier 2,Mobile App,Standard,23,15,"$1,036.79",4,No,No,No,No,No,No,Yes,Yes,No,No,Yes
+CUST-1997,54,Male,Bengaluru,Tier 1,Website,Standard,137,3,,4,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes
+CUST-1998,42,Female,Kolkata,Tier 1,Social Commerce,Standard,18,10,"$1,804.38",2,No,No,No,Yes,No,No,Yes,Yes,No,Yes,Yes
+CUST-1999,28,Male,Indore,Tier 3,Mobile App,Gold,92,7,,4,No,No,No,No,No,No,No,Yes,Yes,No,Yes
+CUST-2000,41,Male,Mumbai,Tier 1,Mobile App,Standard,96,7,"$2,618.68",4,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No
